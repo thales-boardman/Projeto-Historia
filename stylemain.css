@@ -1,0 +1,178 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+
+    background:#f5f5f5;
+
+}
+
+header{
+
+    background:#bf9b4a;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+}
+
+nav{
+
+    display:flex;
+    gap:40px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+
+}
+
+.container{
+
+    width:1200px;
+
+    margin:50px auto;
+
+    display:flex;
+
+    gap:60px;
+
+}
+
+.imagem{
+
+    width:420px;
+
+}
+
+.imagem img{
+
+    width:100%;
+
+    border-radius:10px;
+
+    box-shadow:0px 5px 20px rgba(0,0,0,.2);
+
+}
+
+.info{
+
+    background:white;
+
+    margin-top:20px;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+}
+
+.texto{
+
+    flex:1;
+
+}
+
+.texto h1{
+
+    
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.texto h3{
+
+    color:#b78932;
+
+    margin-bottom:30px;
+
+    font-weight:normal;
+
+}
+
+.texto p{
+
+    font-size:22px;
+
+    line-height:38px;
+
+    margin-bottom:30px;
+
+}
+
+.caixa{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+}
+
+.caixa h2{
+
+    color:#b78932;
+
+    margin-bottom:15px;
+
+}
+
+.botoes{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:40px;
+
+}
+
+button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#bf9b4a;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+button:hover{
+
+    background:#a98435;
+
+}

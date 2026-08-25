@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "titulo": "Morte de Júlio César",
+    "subtitulo": "O fim da República Romana",
+    "descricao": "Júlio César foi assassinado...",
+    "dataHistorica": "15-03-44 a.C.",
+    "categoria": "Roma Antiga",
+    "imagem": "julio.jpg",
+    "tempoLeitura": 2 
+  },
+
+
+
+  {
+    "id": 2,
+    "titulo": "Queda do Muro de Berlim",
+    "subtitulo": "Queda do Muro de Berlim",
+    "descricao": "Queda do Muro de Berlim",
+    "dataHistorica": "23-07-44 d.C.",
+    "categoria": "Russia",
+    "imagem": "pato.jpg",
+    "tempoLeitura": 7 
+  },
+
+   {
+    "id": 3,
+    "titulo": "Chegada do Homem à Lua",
+    "subtitulo": "Chegada do Homem à Lua",
+    "descricao": "Chegada do Homem à Lua",
+    "dataHistorica": "15-03-2026.",
+    "categoria": "Atualidade",
+    "imagem": "sim.jpg",
+    "tempoLeitura": 4 
+  }
+]
