@@ -1,7 +1,7 @@
 import HistoryCard from "../components/HistoryCard";
 import QuoteCarousel from "../components/QuoteCarousel";
 
-function Home({ historia, indice, quantidade, favorita, alternarFavorito, aoSelecionar }) {
+function Home({ historia, indice, quantidade, isDailyStory, favorita, alternarFavorito, aoSelecionar, citacoes }) {
     function historiaAleatoria() {
         if (quantidade < 2) return;
 
@@ -23,8 +23,8 @@ function Home({ historia, indice, quantidade, favorita, alternarFavorito, aoSele
             <section aria-label="Acontecimento em destaque">
                 <div className="section-heading">
                     <div>
-                        <p className="section-kicker">LEITURA EM DESTAQUE</p>
-                        <h2>Um momento que mudou tudo</h2>
+                        <p className="section-kicker">{isDailyStory ? "HISTÓRIA DO DIA" : "LEITURA EM DESTAQUE"}</p>
+                        <h2>{isDailyStory ? "Um momento que mudou tudo" : "Mais um momento da história"}</h2>
                     </div>
                     <span className="story-counter">{String(indice + 1).padStart(2, "0")} <i>/</i> {String(quantidade).padStart(2, "0")}</span>
                 </div>
@@ -38,7 +38,7 @@ function Home({ historia, indice, quantidade, favorita, alternarFavorito, aoSele
                     historiaAleatoria={historiaAleatoria}
                 />
             </section>
-            <QuoteCarousel />
+            <QuoteCarousel citacoes={citacoes} />
         </main>
     );
 }

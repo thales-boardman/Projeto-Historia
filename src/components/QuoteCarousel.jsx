@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
-import citacoes from "../data/citacoes.json";
 
-function QuoteCarousel() {
+function QuoteCarousel({ citacoes }) {
     const [indice, setIndice] = useState(0);
-    const citacao = citacoes[indice];
+    const citacao = citacoes[indice % citacoes.length];
 
     useEffect(() => {
         const intervalo = window.setInterval(() => {
@@ -11,7 +10,7 @@ function QuoteCarousel() {
         }, 9000);
 
         return () => window.clearInterval(intervalo);
-    }, []);
+    }, [citacoes]);
 
     function proximaCitacao() {
         setIndice((atual) => (atual + 1) % citacoes.length);

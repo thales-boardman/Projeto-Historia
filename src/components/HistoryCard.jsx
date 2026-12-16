@@ -65,6 +65,21 @@ function HistoryCard({
                         <TextParagraphs text={historia.importancia} />
                     </div>
                 </div>
+                {historia.fontes?.length > 0 && (
+                    <div className="story-sources">
+                        <span className="context-label">FONTES E LEITURA COMPLEMENTAR</span>
+                        <ul>
+                            {historia.fontes.map((fonte) => (
+                                <li key={fonte.url}>
+                                    <a href={fonte.url} target="_blank" rel="noreferrer">
+                                        {fonte.nome}
+                                        <span aria-hidden="true"> ↗</span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                )}
                 <div className="story-controls">
                     <button
                         className="arrow-button"
