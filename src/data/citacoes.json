@@ -26,5 +26,26 @@
         "data": "4 de julho de 1776",
         "fonte": "https://www.archives.gov/founding-docs/declaration-transcript",
         "creditoFonte": "Declaração de Independência · National Archives · Tradução livre"
+    },
+    {
+        "texto": "Não pergunte o que seu país pode fazer por você; pergunte o que você pode fazer por seu país.",
+        "autor": "John F. Kennedy",
+        "data": "20 de janeiro de 1961",
+        "fonte": "https://millercenter.org/the-presidency/presidential-speeches/january-20-1961-inaugural-address",
+        "creditoFonte": "Discurso de posse · Miller Center · Tradução livre"
+    },
+    {
+        "texto": "A injustiça em qualquer lugar é uma ameaça à justiça em todo lugar.",
+        "autor": "Martin Luther King Jr.",
+        "data": "16 de abril de 1963",
+        "fonte": "https://kinginstitute.stanford.edu/letter-birmingham-jail",
+        "creditoFonte": "Carta da prisão de Birmingham · Stanford"
+    },
+    {
+        "texto": "Liberdade para viver sem medo, em todo lugar do mundo.",
+        "autor": "Franklin D. Roosevelt",
+        "data": "6 de janeiro de 1941",
+        "fonte": "https://millercenter.org/the-presidency/presidential-speeches/january-6-1941-state-union-four-freedoms",
+        "creditoFonte": "Discurso das Quatro Liberdades · Miller Center · Tradução livre"
     }
 ]
