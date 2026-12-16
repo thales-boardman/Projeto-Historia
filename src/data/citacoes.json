@@ -47,5 +47,26 @@
         "data": "6 de janeiro de 1941",
         "fonte": "https://millercenter.org/the-presidency/presidential-speeches/january-6-1941-state-union-four-freedoms",
         "creditoFonte": "Discurso das Quatro Liberdades · Miller Center · Tradução livre"
+    },
+    {
+        "texto": "A tocha foi passada a uma nova geração de americanos.",
+        "autor": "John F. Kennedy",
+        "data": "20 de janeiro de 1961",
+        "fonte": "https://millercenter.org/the-presidency/presidential-speeches/january-20-1961-inaugural-address",
+        "creditoFonte": "Discurso de posse · Miller Center · Tradução livre"
+    },
+    {
+        "texto": "Houston, aqui é a base de Tranquility. A Águia pousou.",
+        "autor": "Neil Armstrong",
+        "data": "20 de julho de 1969",
+        "fonte": "https://apollojournals.org/alsj/a11/a11trans.html",
+        "creditoFonte": "Transcrição da missão Apollo 11 · Tradução livre"
+    },
+    {
+        "texto": "Livre afinal! Livre afinal! Graças a Deus Todo-Poderoso, estamos livres afinal!",
+        "autor": "Martin Luther King Jr.",
+        "data": "28 de agosto de 1963",
+        "fonte": "https://kinginstitute.stanford.edu/i-have-a-dream",
+        "creditoFonte": "Discurso \"Eu tenho um sonho\" · Stanford · Tradução livre"
     }
 ]

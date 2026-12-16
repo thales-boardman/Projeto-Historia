@@ -4,12 +4,12 @@ Uma aplicação para descobrir acontecimentos históricos e entender como eles c
 
 ## O que já funciona
 
-- Leitura de vinte e um acontecimentos, com data, categoria, contexto e importância histórica.
+- Leitura de vinte e um acontecimentos com textos de aproximadamente dois minutos, incluindo data, categoria, contexto e importância histórica.
 - Navegação circular e escolha de um acontecimento aleatório.
 - Biblioteca com todos os acontecimentos.
 - Favoritos salvos no `localStorage` do navegador.
 - Controle de texto com quatro tamanhos, também salvo no navegador.
-- Sete citações históricas que alternam automaticamente e mostram autoria, data e fonte.
+- Dez citações históricas que alternam automaticamente e mostram autoria, data e fonte.
 - Layout responsivo para celular e computador.
 
 ## Executar localmente

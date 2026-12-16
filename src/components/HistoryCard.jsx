@@ -1,5 +1,13 @@
 import { caminhoImagem } from "../utils/assetPath";
 
+function TextParagraphs({ text, className }) {
+    return text.split(/\n\n+/).map((paragraph, index) => (
+        <p className={className} key={`${className || "text"}-${index}`}>
+            {paragraph}
+        </p>
+    ));
+}
+
 function HistoryCard({
     historia,
     indice,
@@ -46,15 +54,15 @@ function HistoryCard({
                 </div>
                 <h3 className="story-title">{historia.titulo}</h3>
                 <p className="story-subtitle">{historia.subtitulo}</p>
-                <p className="story-description">{historia.descricao}</p>
+                <TextParagraphs text={historia.descricao} className="story-description" />
                 <div className="context-grid">
                     <div className="context-block">
                         <span className="context-label">O CONTEXTO</span>
-                        <p>{historia.contexto}</p>
+                        <TextParagraphs text={historia.contexto} />
                     </div>
                     <div className="context-block importance-block">
                         <span className="context-label">POR QUE IMPORTA</span>
-                        <p>{historia.importancia}</p>
+                        <TextParagraphs text={historia.importancia} />
                     </div>
                 </div>
                 <div className="story-controls">

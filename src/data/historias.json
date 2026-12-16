@@ -7,9 +7,9 @@
         "categoria": "Roma Antiga",
         "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Morte de Julio.jpg",
-        "descricao": "Em 15 de março de 44 a.C., Júlio César foi morto no Senado romano por um grupo de conspiradores, entre eles Bruto e Cássio.",
-        "contexto": "A República Romana atravessava uma crise. As vitórias militares de César e sua concentração de poder preocupavam parte do Senado, que temia o fim das instituições republicanas.",
-        "importancia": "O assassinato não restaurou a República: provocou novas guerras civis e abriu caminho para o Império Romano, inaugurado por Augusto."
+        "descricao": "Em 15 de março de 44 a.C., Júlio César foi morto durante uma sessão do Senado, no Teatro de Pompeu, em Roma. Um grupo de senadores o cercou e o golpeou; entre os conspiradores estavam Marco Júnio Bruto e Caio Cássio. A data era conhecida no calendário romano como os Idos de Março. César havia retornado das campanhas militares como uma figura extremamente poderosa e acabara de ser nomeado ditador perpétuo.\n\nO assassinato foi apresentado pelos conspiradores como uma tentativa de impedir que Roma se tornasse uma monarquia. A morte do líder, porém, não produziu uma restauração simples das antigas instituições. A cidade entrou em luto e novas disputas pelo poder começaram quase imediatamente.",
+        "contexto": "A República Romana era governada por magistrados, assembleias e pelo Senado, mas esses mecanismos enfrentavam conflitos sociais e políticos havia décadas. Generais que comandavam exércitos leais a si próprios passaram a influenciar diretamente a política. César ganhou destaque nas guerras da Gália e, depois de atravessar o rio Rubicão com suas tropas em 49 a.C., venceu uma guerra civil contra Pompeu e seus aliados.\n\nComo governante, promoveu reformas administrativas, ampliou o Senado e distribuiu terras a veteranos e cidadãos. Ao mesmo tempo, concentrou cargos e honrarias em suas mãos. Alguns senadores temiam perder influência e acreditavam que ele poderia tornar hereditário o poder que acumulava.",
+        "importancia": "A conspiração não devolveu a estabilidade à República. O herdeiro político de César, Otaviano, aliou-se a Marco Antônio e Lépido para derrotar os assassinos; depois, os próprios aliados entraram em conflito. Décadas de guerras civis terminaram com a vitória de Otaviano, que recebeu o título de Augusto e se tornou o primeiro imperador romano.\n\nO episódio mostra como uma decisão política pode ter consequências diferentes das pretendidas por seus autores. Os conspiradores queriam impedir a concentração de poder, mas a violência enfraqueceu ainda mais as instituições republicanas. A transição para o Império não aconteceu num único dia: foi um processo longo, marcado por disputas, reformas e mudanças na forma de governar Roma."
     },
 
 
@@ -20,11 +20,11 @@
         "subtitulo": "O símbolo do fim da Guerra Fria",
         "data": "9 de novembro de 1989",
         "categoria": "História Moderna",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Queda do Muro de Berlim.png",
-        "descricao": "Na noite de 9 de novembro de 1989, a abertura dos postos de passagem entre Berlim Oriental e Ocidental levou milhares de pessoas às ruas e ao muro.",
-        "contexto": "Construído em 1961, o Muro de Berlim separava famílias e simbolizava a divisão da Alemanha e da Europa durante a Guerra Fria.",
-        "importancia": "A abertura do muro acelerou a reunificação alemã, concluída em 1990, e tornou-se um símbolo das mudanças políticas que transformaram a Europa."
+        "descricao": "Na noite de 9 de novembro de 1989, uma coletiva de imprensa anunciou novas regras de viagem para os cidadãos da Alemanha Oriental. Ao ser questionado sobre quando entrariam em vigor, o porta-voz Günter Schabowski respondeu, de forma improvisada, que valiam “imediatamente”. Milhares de pessoas foram aos postos de controle de Berlim e exigiram passagem.\n\nSem instruções claras, os guardas abriram as fronteiras. Moradores dos dois lados se encontraram, atravessaram os pontos de passagem e subiram no muro. Imagens da celebração circularam pelo mundo. A estrutura não desapareceu naquela noite, mas a barreira que havia dividido a cidade por quase três décadas deixou de funcionar como antes.",
+        "contexto": "Depois da Segunda Guerra Mundial, a Alemanha foi dividida em zonas de ocupação. Em 1949, surgiram dois países: a República Federal da Alemanha, alinhada ao bloco ocidental, e a República Democrática Alemã, ligada à União Soviética. Berlim também ficou dividida, embora estivesse dentro do território oriental.\n\nConstruído em 1961, o muro impedia que moradores do leste fugissem para o oeste, onde muitos buscavam melhores oportunidades e maior liberdade política. A separação cortou ruas, interrompeu trajetos cotidianos e afastou famílias. Em 1989, protestos, dificuldades econômicas e reformas políticas na União Soviética aumentaram a pressão por mudanças na Alemanha Oriental.",
+        "importancia": "A abertura das passagens acelerou o processo que levou à reunificação alemã, formalizada em 3 de outubro de 1990. Também se tornou um símbolo do enfraquecimento dos regimes comunistas do Leste Europeu e do fim da divisão política que marcou a Guerra Fria.\n\nA mudança não resolveu de imediato as diferenças econômicas e sociais entre as regiões alemãs. Tampouco foi causada por um único anúncio: resultou de manifestações populares, decisões políticas e transformações internacionais. A história do muro lembra tanto a força das mobilizações coletivas quanto o impacto concreto que fronteiras políticas podem ter na vida das pessoas."
     },
 
     {
@@ -33,11 +33,11 @@
         "subtitulo": "Um pequeno passo...",
         "data": "20 de julho de 1969",
         "categoria": "Exploração Espacial",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Chegada do Homem à Lua.jpg",
-        "descricao": "Em 20 de julho de 1969, Neil Armstrong e Buzz Aldrin caminharam na superfície lunar, enquanto Michael Collins permaneceu em órbita. A missão Apollo 11 foi realizada pela NASA.",
-        "contexto": "A chegada à Lua aconteceu durante a corrida espacial entre Estados Unidos e União Soviética, em meio à disputa tecnológica e política da Guerra Fria.",
-        "importancia": "A missão demonstrou capacidades inéditas de engenharia e ampliou o conhecimento científico sobre a Lua, inspirando gerações de pesquisadores."
+        "descricao": "Em 20 de julho de 1969, o módulo lunar Eagle pousou no Mar da Tranquilidade. Neil Armstrong desceu primeiro e se tornou o primeiro ser humano a caminhar na Lua; Buzz Aldrin juntou-se a ele pouco depois. Michael Collins permaneceu no módulo de comando, em órbita lunar, garantindo a etapa necessária para o retorno da equipe.\n\nOs astronautas permaneceram na superfície por cerca de duas horas e meia, coletaram amostras, instalaram instrumentos e registraram observações. A missão Apollo 11 terminou com o reencontro da tripulação no módulo de comando e o retorno seguro à Terra, onde os três astronautas foram recebidos como heróis.",
+        "contexto": "A viagem foi resultado de anos de pesquisa e de um programa espacial iniciado após o presidente John F. Kennedy estabelecer a meta de levar pessoas à Lua e trazê-las de volta em segurança antes do fim da década. A NASA coordenou milhares de profissionais, universidades e empresas para desenvolver foguetes, computadores, trajes e sistemas de navegação.\n\nO projeto ocorreu durante a Guerra Fria, quando Estados Unidos e União Soviética competiam por influência e prestígio. Os soviéticos haviam lançado o primeiro satélite artificial e enviado Yuri Gagarin ao espaço antes dos norte-americanos. A disputa acelerou investimentos científicos, mas também foi marcada por prioridades políticas e militares.",
+        "importancia": "A Apollo 11 mostrou que uma missão tripulada podia viajar a outro corpo celeste, pousar, realizar atividades e regressar. As amostras lunares ajudaram pesquisadores a estudar a composição e a história da Lua, enquanto os dados técnicos influenciaram avanços em engenharia, telecomunicações e computação.\n\nO feito não foi obra de uma única pessoa: envolveu uma grande equipe e aproveitou décadas de conhecimento científico. A missão tornou-se uma referência mundial e inspirou estudantes a seguir carreiras em ciência e tecnologia. Também levantou perguntas sobre os custos e os objetivos da exploração espacial, questões que continuam relevantes nos programas espaciais atuais."
     },
 
     {
@@ -48,9 +48,9 @@
         "categoria": "História do Brasil",
         "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Descobrimento do Brasil.jpg",
-        "descricao": "Em 22 de abril de 1500, a frota portuguesa comandada por Pedro Álvares Cabral avistou o litoral do território que viria a ser o Brasil, onde já viviam diversos povos indígenas.",
-        "contexto": "A expedição integrava as viagens marítimas portuguesas que conectavam a Europa a rotas comerciais na África e na Ásia. O contato marcou o início da colonização portuguesa.",
-        "importancia": "O encontro deu início a profundas transformações para os povos originários e à formação histórica do Brasil, marcada por disputas, exploração e diversidade cultural."
+        "descricao": "Em 22 de abril de 1500, a expedição portuguesa comandada por Pedro Álvares Cabral avistou o litoral do território que hoje chamamos Brasil. A frota ancorou na região da atual Bahia e, nos dias seguintes, seus integrantes tiveram os primeiros contatos registrados com comunidades indígenas locais. A carta de Pero Vaz de Caminha descreveu a viagem e foi enviada ao rei de Portugal.\n\nA palavra “descobrimento” aparece em relatos tradicionais, mas o território não era desconhecido nem vazio: povos indígenas viviam aqui havia milhares de anos, com línguas, culturas e formas próprias de organização. Por isso, muitos historiadores preferem falar em chegada dos portugueses ou início da colonização.",
+        "contexto": "Portugal investia em navegação pelo Atlântico e buscava rotas comerciais que ligassem a Europa à África e à Ásia. A viagem de Cabral fazia parte desse projeto, embora ainda exista debate entre historiadores sobre o quanto a chegada ao litoral americano foi planejada ou resultado de uma rota desviada.\n\nOs primeiros contatos envolveram trocas, observação e tentativas de comunicação, mas foram seguidos por mudanças profundas. A ocupação portuguesa avançou ao longo do litoral, acompanhada pela exploração de recursos naturais, pela imposição de instituições coloniais e por conflitos com povos originários. As relações variaram conforme as regiões e os períodos.",
+        "importancia": "A chegada dos portugueses iniciou uma história de colonização que transformou a vida de milhões de indígenas e conectou o território a redes atlânticas de comércio e poder. A exploração de pau-brasil, a criação de engenhos e a escravização de africanos moldaram a economia colonial e deixaram marcas profundas na sociedade.\n\nO Brasil atual também é resultado da resistência indígena e africana, de migrações e de intercâmbios culturais diversos. Rever a expressão “descobrimento” ajuda a reconhecer diferentes perspectivas e a entender que a história não começou com a chegada europeia. O acontecimento é importante justamente porque abre uma etapa de encontros, violências e transformações cujos efeitos ainda são debatidos."
     },
     {
         "id": 5,
@@ -58,11 +58,11 @@
         "subtitulo": "Liberdade, Igualdade e Fraternidade",
         "data": "14 de julho de 1789",
         "categoria": "História Moderna",
-        "tempoLeitura": "4 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Revolucao Francesa.jpg",
-        "descricao": "Em 14 de julho de 1789, habitantes de Paris tomaram a Bastilha, uma fortaleza e prisão que simbolizava o poder real. O episódio tornou-se um marco da Revolução Francesa.",
-        "contexto": "A França enfrentava uma grave crise financeira e social. A desigualdade entre os grupos sociais e a insatisfação com a monarquia alimentavam a mobilização popular.",
-        "importancia": "A Revolução transformou as estruturas políticas francesas e difundiu ideias de cidadania e direitos, embora seus rumos tenham mudado muitas vezes ao longo dos anos."
+        "descricao": "Em 14 de julho de 1789, moradores de Paris invadiram a Bastilha, uma fortaleza usada como prisão e depósito de armas. O local tinha poucos prisioneiros naquele momento, mas era visto como símbolo da autoridade real. A multidão buscava pólvora e armas em meio ao temor de que tropas do rei dispersassem a assembleia que discutia uma nova ordem política.\n\nA tomada da Bastilha não encerrou a revolução: foi um dos episódios iniciais de um processo que passou por reformas, derrubada da monarquia, guerra e mudanças radicais. A data é hoje celebrada como feriado nacional na França.",
+        "contexto": "A França do século XVIII enfrentava dívidas elevadas, crises de abastecimento e um sistema social desigual. A nobreza e o clero tinham privilégios, enquanto grande parte dos impostos recaía sobre o chamado Terceiro Estado, que reunia grupos muito diferentes, de camponeses a comerciantes. Más colheitas e o alto preço do pão agravavam a insatisfação.\n\nEm 1789, o rei Luís XVI convocou os Estados Gerais para discutir a crise financeira. Representantes do Terceiro Estado formaram uma Assembleia Nacional e reivindicaram poder para elaborar uma constituição. Em Paris e no campo, manifestações e revoltas ampliaram a pressão sobre a monarquia.",
+        "importancia": "A Revolução Francesa aboliu privilégios feudais, derrubou a monarquia e abriu espaço para novas ideias sobre cidadania, soberania popular e direitos. Seus acontecimentos influenciaram movimentos políticos na Europa e nas Américas, embora a aplicação desses princípios tenha sido desigual e muitas vezes contraditória.\n\nA revolução também foi marcada por violência e disputas internas. O período do Terror, as guerras e a ascensão de Napoleão mostram que a mudança política não foi linear. Estudar o processo permite entender tanto a força dos ideais de liberdade e igualdade quanto os conflitos que surgem quando sociedades tentam reorganizar o poder."
     },
     {
         "id": 6,
@@ -70,11 +70,11 @@
         "subtitulo": "O Grito do Ipiranga",
         "data": "7 de setembro de 1822",
         "categoria": "História do Brasil",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Independencia do Brasil.jpg",
-        "descricao": "Em 7 de setembro de 1822, Dom Pedro declarou a separação política do Brasil de Portugal. O processo de independência envolveu disputas que se estenderam por diferentes regiões.",
-        "contexto": "A relação entre as Cortes portuguesas e o governo instalado no Brasil se deteriorou após o retorno de Dom João VI a Portugal. Grupos locais defendiam maior autonomia.",
-        "importancia": "A independência criou um Estado brasileiro separado de Portugal, mas manteve a monarquia e a escravidão, que só seria abolida décadas depois, em 1888."
+        "descricao": "Em 7 de setembro de 1822, às margens do riacho Ipiranga, Dom Pedro anunciou a separação política do Brasil de Portugal. A cena ficou associada ao “Grito do Ipiranga”, embora a independência tenha sido construída por decisões, conflitos e negociações que começaram antes e continuaram depois daquele dia.\n\nO novo governo precisou afirmar sua autoridade em várias províncias, onde havia grupos favoráveis a Portugal e disputas sobre quem deveria governar. A separação foi reconhecida por Portugal em 1825, após negociações diplomáticas e o pagamento de uma indenização.",
+        "contexto": "Desde 1808, a corte portuguesa estava instalada no Rio de Janeiro. Em 1820, a Revolução Liberal do Porto exigiu o retorno do rei Dom João VI e tentou recuperar o controle político sobre o Brasil. Quando o monarca voltou a Lisboa, seu filho Dom Pedro permaneceu como regente.\n\nAs Cortes portuguesas passaram a exigir medidas que muitos grupos no Brasil interpretaram como uma tentativa de reduzir a autonomia conquistada desde 1808. Elites locais, comerciantes e funcionários públicos tinham interesses distintos, mas parte deles apoiou a permanência de Dom Pedro. O “Dia do Fico”, em janeiro de 1822, foi um momento importante dessa ruptura gradual.",
+        "importancia": "A independência criou um Estado brasileiro separado de Portugal e manteve a monarquia sob Dom Pedro I. Ela não significou uma transformação social equivalente: a escravidão continuou, a participação política permaneceu restrita e a vida dos povos indígenas e da maioria da população pouco mudou de imediato.\n\nO processo também não foi pacífico em todo o território. Conflitos ocorreram em províncias como Bahia, Maranhão, Pará e Cisplatina, e a consolidação do novo país levou anos. Por isso, a independência pode ser entendida como uma construção política complexa, com diferentes protagonistas e consequências que variaram entre regiões e grupos sociais."
     },
     {
         "id": 7,
@@ -82,11 +82,11 @@
         "subtitulo": "O fim do Império Bizantino",
         "data": "29 de maio de 1453",
         "categoria": "Idade Média",
-        "tempoLeitura": "4 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Queda de Constantinopla.png",
-        "descricao": "Em 29 de maio de 1453, tropas otomanas comandadas pelo sultão Mehmed II conquistaram Constantinopla, capital do Império Bizantino.",
-        "contexto": "O Império Bizantino havia perdido grande parte de seus territórios e enfrentava o avanço otomano. A cidade, apesar de suas muralhas, estava isolada e com poucos recursos.",
-        "importancia": "A conquista encerrou o Império Bizantino e consolidou o poder otomano na região. Sua importância histórica é ampla, embora a data seja apenas uma das convenções usadas para marcar o fim da Idade Média."
+        "descricao": "Em 29 de maio de 1453, após um cerco de cerca de sete semanas, tropas otomanas lideradas pelo sultão Mehmed II entraram em Constantinopla. A cidade era a capital do Império Bizantino e uma das mais importantes do Mediterrâneo. Sua queda encerrou mais de mil anos de história imperial romana no Oriente.\n\nA defesa foi liderada pelo imperador Constantino XI, que morreu durante os combates. As muralhas da cidade resistiram por séculos, mas os canhões otomanos, a pressão contínua e o isolamento do império contribuíram para a vitória de Mehmed II.",
+        "contexto": "O Império Bizantino era a continuação oriental do Império Romano, mas havia perdido muitos territórios ao longo dos séculos. Disputas internas, cruzadas e a expansão de potências vizinhas enfraqueceram sua capacidade de defesa. No século XV, Constantinopla era praticamente cercada por territórios otomanos e dependia de poucos aliados.\n\nMehmed II preparou o cerco com uma frota e artilharia, incluindo grandes canhões capazes de atacar as muralhas. Os defensores eram em número muito menor e precisavam proteger uma extensa linha de fortificações. A cidade também tinha importância comercial e estratégica por controlar passagens entre o Mar Negro e o Mediterrâneo.",
+        "importancia": "Com a conquista, Mehmed II consolidou o poder otomano na região e fez de Constantinopla uma capital imperial. A cidade preservou seu papel como centro político e comercial, agora sob administração otomana, e sua população e arquitetura mudaram ao longo do tempo.\n\nA queda é frequentemente usada como marco simbólico do fim da Idade Média na Europa, mas historiadores não consideram que uma única batalha tenha encerrado uma era. A transformação foi gradual e ocorreu de maneiras diferentes em cada região. O episódio ajuda a compreender o crescimento otomano, as conexões entre continentes e a continuidade de instituições e culturas após uma mudança de governo."
     },
     {
         "id": 8,
@@ -94,14 +94,14 @@
         "subtitulo": "Livros para muito mais gente",
         "data": "Por volta de 1450",
         "categoria": "História da Tecnologia",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/960px-Gutenberg_press.png",
         "imagemDescricao": "Réplica de uma prensa de Gutenberg no International Printing Museum.",
         "imagemCredito": "International Printing Museum (CC0 1.0)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
-        "descricao": "Em meados do século XV, Johannes Gutenberg aperfeiçoou na Europa um sistema de impressão com tipos metálicos móveis e uma prensa mecânica. A Bíblia impressa em sua oficina tornou-se uma das primeiras grandes obras produzidas com essa técnica.",
-        "contexto": "Antes da impressão em escala, copiar um livro à mão levava muito tempo. A prensa reunia técnicas já conhecidas, como o papel e a impressão, em um processo que permitia produzir várias cópias com mais rapidez.",
-        "importancia": "A impressão ampliou a circulação de livros e ideias na Europa e influenciou a educação, a ciência e a vida religiosa. Outras regiões, especialmente a China e a Coreia, já possuíam tradições próprias de impressão."
+        "descricao": "Por volta de 1450, Johannes Gutenberg aperfeiçoou em Mainz, no Sacro Império Romano-Germânico, um sistema europeu de impressão com tipos metálicos móveis, tinta adequada e uma prensa mecânica. Cada letra podia ser rearranjada para formar novas páginas, tornando possível produzir várias cópias de um texto sem copiá-lo à mão.\n\nA Bíblia de Gutenberg, impressa em latim na década de 1450, é uma das obras mais conhecidas associadas à sua oficina. A inovação não surgiu de uma única ideia: reuniu técnicas de metalurgia, prensagem, fabricação de papel e impressão que já existiam em diferentes lugares.",
+        "contexto": "Antes da imprensa, livros europeus eram copiados principalmente por escribas, num processo lento e caro. Mosteiros, universidades e cortes mantinham bibliotecas, mas o acesso a manuscritos era limitado. O papel, que chegou à Europa por rotas comerciais a partir da Ásia, ajudou a criar condições para a produção de livros em maior escala.\n\nA impressão com blocos e formas móveis já tinha histórias próprias na China e na Coreia, muito antes de Gutenberg. O sistema desenvolvido em Mainz foi adaptado às condições europeias e permitiu montar páginas com letras metálicas reutilizáveis. Oficinas semelhantes se espalharam por cidades ligadas ao comércio e às universidades.",
+        "importancia": "A prensa tornou mais rápida a reprodução de textos e ajudou a ampliar a circulação de livros, panfletos e ideias na Europa. Isso favoreceu a expansão das universidades, a publicação de obras científicas e a difusão de movimentos religiosos, como a Reforma Protestante. A mudança também estimulou o crescimento de oficinas e de novos ofícios urbanos.\n\nA tecnologia não tornou imediatamente a leitura acessível a todos: alfabetização, custo dos livros e censura continuaram sendo barreiras. Ainda assim, a possibilidade de produzir muitas cópias idênticas transformou a comunicação e a preservação do conhecimento. A história de Gutenberg também lembra que grandes invenções costumam combinar saberes de várias culturas, e não nascer isoladamente."
     },
     {
         "id": 9,
@@ -109,14 +109,14 @@
         "subtitulo": "Doze segundos que mudaram a aviação",
         "data": "17 de dezembro de 1903",
         "categoria": "Aviação",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/First_flight3.jpg/1280px-First_flight3.jpg",
         "imagemDescricao": "Fotografia de John T. Daniels do primeiro voo dos irmãos Wright, em 1903.",
         "imagemCredito": "John T. Daniels / Library of Congress (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
-        "descricao": "Em Kill Devil Hills, na Carolina do Norte, Orville Wright pilotou o Flyer em um voo controlado, motorizado e mais pesado que o ar. A aeronave percorreu cerca de 36 metros em 12 segundos.",
-        "contexto": "Os irmãos Orville e Wilbur Wright estudavam equilíbrio e controle, além de sustentação e propulsão. O voo foi breve, mas resultado de anos de testes com planadores e modelos.",
-        "importancia": "O experimento ajudou a abrir caminho para a aviação motorizada. Naquele mesmo dia, os irmãos realizaram mais três voos, sendo o mais longo de aproximadamente 260 metros."
+        "descricao": "Em 17 de dezembro de 1903, em Kill Devil Hills, na Carolina do Norte, Orville Wright pilotou o Flyer em um voo controlado, motorizado e mais pesado que o ar. O primeiro percurso durou 12 segundos e cobriu cerca de 36 metros. Wilbur acompanhou o teste e fotografou o momento.\n\nNaquele dia, os irmãos realizaram mais três voos; o último, pilotado por Wilbur, percorreu aproximadamente 260 metros. O feito foi resultado de testes com planadores, experimentos próprios e estudo cuidadoso de como controlar a direção e a inclinação da aeronave.",
+        "contexto": "No fim do século XIX, inventores de vários países tentavam construir máquinas capazes de voar. Balões e dirigíveis já estavam em uso, mas controlar uma aeronave motorizada mais pesada que o ar era um desafio diferente. Orville e Wilbur Wright administravam uma oficina de bicicletas e aplicaram seus conhecimentos de equilíbrio e mecânica a esse problema.\n\nEles construíram um túnel de vento para comparar formatos de asas e desenvolveram um sistema de controle que permitia inclinar a aeronave e corrigir sua direção. Seus testes anteriores com planadores ocorreram em Kitty Hawk, região conhecida por ventos constantes. O voo de 1903 foi curto e ocorreu diante de poucas testemunhas, ao contrário de demonstrações públicas que viriam depois.",
+        "importancia": "O Flyer demonstrou uma combinação funcional de sustentação, propulsão e controle em voo. Os irmãos continuaram aperfeiçoando a aeronave, e suas demonstrações posteriores ajudaram a convencer governos e investidores de que aviões poderiam ter aplicações práticas. A aviação evoluiu rapidamente nas décadas seguintes, com usos civis e militares.\n\nA prioridade histórica do primeiro voo é debatida: outros inventores reivindicaram experiências anteriores, e Alberto Santos-Dumont realizou em 1906, diante do público em Paris, um voo amplamente documentado com o 14-bis. Reconhecer as diferentes contribuições evita reduzir a história da aviação a um único evento e mostra como a tecnologia se desenvolveu por meio de experiências em vários países."
     },
     {
         "id": 10,
@@ -124,14 +124,14 @@
         "subtitulo": "A travessia que terminou no Atlântico",
         "data": "15 de abril de 1912",
         "categoria": "História Contemporânea",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Titanic_sinking%2C_painting_by_Willy_St%C3%B6wer.jpg/1280px-Titanic_sinking%2C_painting_by_Willy_St%C3%B6wer.jpg",
         "imagemDescricao": "Pintura de Willy Stöwer que representa o naufrágio do Titanic.",
         "imagemCredito": "Willy Stöwer (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Titanic_sinking,_painting_by_Willy_St%C3%B6wer.jpg",
-        "descricao": "Pouco depois da meia-noite de 15 de abril de 1912, o RMS Titanic afundou no Atlântico Norte após colidir com um iceberg durante sua viagem inaugural. Mais de 1.500 pessoas morreram.",
-        "contexto": "O navio partira de Southampton rumo a Nova York. A colisão aconteceu na noite de 14 de abril, e a capacidade insuficiente de botes salva-vidas deixou muitos passageiros e tripulantes sem lugar.",
-        "importancia": "O desastre levou a investigações internacionais e a novas regras de segurança marítima, incluindo maior disponibilidade de botes e monitoramento contínuo por rádio."
+        "descricao": "Na noite de 14 de abril de 1912, durante sua viagem inaugural de Southampton a Nova York, o RMS Titanic colidiu com um iceberg no Atlântico Norte. O navio começou a afundar e desapareceu sob o mar nas primeiras horas de 15 de abril. Mais de 1.500 passageiros e tripulantes morreram; cerca de 700 sobreviveram.\n\nA evacuação foi dificultada pelo número insuficiente de botes salva-vidas para todos a bordo e pela demora em compreender a gravidade dos danos. Os navios próximos receberam pedidos de socorro por rádio, mas não conseguiram chegar a tempo de resgatar todos.",
+        "contexto": "O Titanic era um transatlântico da White Star Line, construído em Belfast para atender ao intenso movimento de passageiros entre a Europa e a América do Norte. A travessia reunia pessoas de diferentes classes sociais: viajantes ricos em cabines luxuosas, imigrantes que buscavam uma nova vida e trabalhadores responsáveis pelo funcionamento do navio.\n\nO projeto incluía compartimentos estanques, o que alimentou a confiança de que o navio poderia permanecer flutuando após alguns tipos de dano. No entanto, a colisão comprometeu mais compartimentos do que o sistema conseguia isolar. A noite fria, a localização remota e a comunicação limitada tornaram o resgate ainda mais difícil.",
+        "importancia": "O naufrágio provocou investigações no Reino Unido e nos Estados Unidos e expôs falhas na segurança de grandes embarcações. Entre as mudanças posteriores estiveram regras mais rigorosas sobre a quantidade de botes salva-vidas, exercícios de evacuação e manutenção de vigilância por rádio durante toda a viagem. A convenção internacional SOLAS, criada em 1914, consolidou normas de segurança marítima.\n\nA tragédia também revelou diferenças de classe e gênero nas chances de sobrevivência, embora as experiências individuais tenham sido variadas. O Titanic permanece na memória coletiva por causa de suas dimensões, de sua viagem inaugural e das vidas perdidas. Estudar o desastre ajuda a compreender como confiança excessiva, decisões operacionais e regras insuficientes podem se combinar em uma catástrofe."
     },
     {
         "id": 11,
@@ -139,14 +139,14 @@
         "subtitulo": "A assinatura da Lei Áurea",
         "data": "13 de maio de 1888",
         "categoria": "História do Brasil",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Gilberto_Ferrez%2C_Getty_Museum%2C_Abolition_of_slavery_by_Princess_Isabel_of_Bresil%2C_1888.png/1280px-Gilberto_Ferrez%2C_Getty_Museum%2C_Abolition_of_slavery_by_Princess_Isabel_of_Bresil%2C_1888.png",
         "imagemDescricao": "Fotografia de Gilberto Ferrez relacionada à assinatura da Lei Áurea, em 1888.",
         "imagemCredito": "Gilberto Ferrez / Getty Research Institute (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Gilberto_Ferrez,_Getty_Museum,_Abolition_of_slavery_by_Princess_Isabel_of_Bresil,_1888.png",
-        "descricao": "Em 13 de maio de 1888, a princesa Isabel sancionou a Lei Áurea, que declarou extinta a escravidão no Brasil. A lei tinha dois artigos e foi aprovada após décadas de resistência e mobilização abolicionista.",
-        "contexto": "Pessoas escravizadas resistiram de muitas formas, e movimentos abolicionistas ganharam força no século XIX. Leis anteriores limitaram parcialmente o regime, mas milhões continuaram privados de liberdade.",
-        "importancia": "A abolição encerrou legalmente a escravidão, mas não garantiu terra, reparação nem igualdade à população liberta. Seus efeitos e desigualdades continuam importantes para compreender o Brasil."
+        "descricao": "Em 13 de maio de 1888, a princesa Isabel sancionou a Lei Áurea, que declarou extinta a escravidão no Brasil. A lei tinha apenas dois artigos, mas sua aprovação foi resultado de décadas de resistência de pessoas escravizadas, mobilização abolicionista, fugas, quilombos e mudanças políticas.\n\nA assinatura encerrou legalmente um sistema que havia sido imposto por mais de três séculos e submetido milhões de africanos e seus descendentes à violência e ao trabalho forçado. A notícia foi celebrada por muitas pessoas, mas a liberdade formal não veio acompanhada de políticas amplas de integração social.",
+        "contexto": "A escravidão foi central para a economia colonial e imperial, sustentando atividades como a produção de açúcar, mineração e café. Pessoas escravizadas resistiram de muitas formas: preservaram culturas, organizaram comunidades, negociaram espaços de autonomia, fugiram e enfrentaram seus senhores. Movimentos abolicionistas ganharam força no século XIX, com participação de jornalistas, advogados, associações e pessoas libertas.\n\nLeis anteriores, como a do Ventre Livre de 1871 e a dos Sexagenários de 1885, limitaram alguns aspectos do sistema, mas mantiveram milhões de pessoas sob escravidão. Fugas em massa e a recusa de setores da sociedade em capturar fugitivos enfraqueceram a instituição nos anos finais do Império.",
+        "importancia": "A Lei Áurea tornou ilegal a escravidão, mas não ofereceu terra, moradia, educação ou reparação à população liberta. Muitas pessoas precisaram negociar trabalho e sustento em condições profundamente desiguais, enquanto o racismo continuou moldando oportunidades e relações sociais depois da queda da monarquia.\n\nA abolição não deve ser apresentada como um presente concedido por uma única pessoa: foi resultado da ação coletiva e prolongada de pessoas negras, escravizadas e livres, além de diferentes aliados. Reconhecer esse protagonismo e as consequências da falta de políticas de inclusão é essencial para entender a história brasileira e as desigualdades que persistem."
     },
     {
         "id": 12,
@@ -154,16 +154,16 @@
         "subtitulo": "Atenas recebe atletas do mundo",
         "data": "6 de abril de 1896",
         "categoria": "História do Esporte",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Athens2.jpg/1280px-Athens2.jpg",
         "imagemDescricao": "Vista do Estádio Panatenaico, em Atenas, onde aconteceram os primeiros Jogos Olímpicos modernos.",
         "imagemCredito": "Christos Doudoulakis",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Athens2.jpg",
         "imagemLicenca": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imagemLicencaNome": "CC BY-SA 4.0",
-        "descricao": "Em 6 de abril de 1896, foram inaugurados em Atenas os primeiros Jogos Olímpicos da era moderna. A cerimônia aconteceu no Estádio Panatenaico, diante de uma multidão.",
-        "contexto": "O francês Pierre de Coubertin promoveu a retomada internacional dos Jogos, e o recém-criado Comitê Olímpico Internacional escolheu Atenas para a primeira edição.",
-        "importancia": "Os Jogos reintroduziram uma competição esportiva internacional que se tornaria uma tradição mundial. A edição de 1896 ainda excluía mulheres das provas, um reflexo das desigualdades da época."
+        "descricao": "Em 6 de abril de 1896, foram inaugurados em Atenas os primeiros Jogos Olímpicos da era moderna. A cerimônia aconteceu no Estádio Panatenaico, reconstruído para receber a competição, e reuniu atletas de vários países em provas de atletismo, natação, ginástica, ciclismo e outros esportes.\n\nOs Jogos duraram pouco mais de uma semana e terminaram com uma cerimônia de premiação e a entrega de coroas de oliveira aos vencedores. A edição foi menor e mais simples do que as Olimpíadas atuais, mas estabeleceu a base de um encontro esportivo internacional que se repetiria em diferentes cidades.",
+        "contexto": "Na Grécia antiga, festivais esportivos eram realizados em homenagem aos deuses, mas essa tradição havia desaparecido havia muitos séculos. No século XIX, o interesse por estudos clássicos e por educação física levou a iniciativas para recuperar competições atléticas. O francês Pierre de Coubertin defendeu a criação de um evento internacional que aproximasse jovens de diferentes países.\n\nO Comitê Olímpico Internacional foi fundado em 1894 e escolheu Atenas como sede inaugural. A escolha conectava a nova competição ao legado grego. A organização contou com apoio de autoridades locais e de Georgios Averoff, que financiou parte da reconstrução do estádio. As regras e modalidades ainda variavam bastante entre esportes e países.",
+        "importancia": "Os Jogos de 1896 ajudaram a estabelecer uma tradição de competições internacionais que cresceu ao longo do século XX. O evento estimulou a criação de federações esportivas, regras compartilhadas e encontros regulares entre atletas de diferentes lugares. O movimento olímpico também passou a incluir novas modalidades e edições de inverno.\n\nA competição refletia as desigualdades de sua época: mulheres foram excluídas das provas oficiais, e o acesso ao esporte dependia de recursos e posição social. Ao longo do tempo, a participação feminina aumentou, embora a igualdade ainda seja uma meta em debate. A história dos Jogos permite observar tanto a força do esporte como espaço de intercâmbio quanto as disputas políticas e sociais que acompanham grandes eventos."
     },
     {
         "id": 13,
@@ -171,14 +171,14 @@
         "subtitulo": "Um limite ao poder do rei",
         "data": "15 de junho de 1215",
         "categoria": "Europa Medieval",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
         "imagemDescricao": "Uma das quatro cópias sobreviventes da Magna Carta de 1215, preservada pela British Library.",
         "imagemCredito": "British Library (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
-        "descricao": "Em Runnymede, na Inglaterra, o rei João selou a Magna Carta após pressão de um grupo de barões. O documento estabeleceu compromissos que limitavam alguns poderes reais.",
-        "contexto": "O acordo surgiu em meio a conflitos entre o rei e os barões sobre impostos, decisões judiciais e autoridade. A carta foi anulada pouco depois e reeditada em versões posteriores.",
-        "importancia": "A Magna Carta não criou uma democracia nem direitos iguais para todos, mas se tornou um símbolo histórico de que governantes também estão sujeitos a regras."
+        "descricao": "Em junho de 1215, no campo de Runnymede, o rei João da Inglaterra selou a Magna Carta depois de uma rebelião de barões. O texto foi escrito em latim e reuniu compromissos sobre impostos, justiça e limites à autoridade real. Não foi uma constituição moderna: muitos de seus artigos tratavam diretamente dos direitos e interesses dos barões.\n\nA versão original teve vida curta. O papa a anulou poucos meses depois, e a guerra entre o rei e os nobres recomeçou. Ainda assim, versões revisadas foram emitidas por monarcas posteriores, preservando alguns princípios do documento e dando início a uma longa história de interpretações.",
+        "contexto": "João assumiu o trono inglês em 1199 e enfrentou conflitos com a nobreza, com a Igreja e com reinos vizinhos. A perda de territórios na França e o custo de campanhas militares pressionaram as finanças da Coroa. Para levantar recursos, o rei exigiu impostos e taxas que provocaram resistência entre os barões.\n\nEm 1215, um grupo de nobres armados ocupou Londres e obrigou João a negociar. O acordo buscava resolver a crise imediata e proteger privilégios específicos, como a herança de propriedades e limites a certas cobranças. Algumas cláusulas mencionavam a proteção contra prisões arbitrárias, mas se aplicavam a uma parcela muito restrita da sociedade medieval.",
+        "importancia": "A Magna Carta não estabeleceu igualdade política universal nem impediu que reis governassem de forma autoritária. Seu significado mudou ao longo dos séculos: juristas e parlamentares passaram a interpretá-la como evidência de que o poder do governante podia ser limitado por leis e costumes.\n\nEssa leitura posterior influenciou debates sobre devido processo legal, autoridade do Parlamento e direitos individuais, embora nem sempre correspondesse às intenções originais dos barões. O documento é importante tanto pelo contexto de 1215 quanto pela maneira como gerações seguintes recorreram a ele para defender limites ao poder. Ele mostra que textos políticos podem adquirir novos sentidos conforme mudam as sociedades."
     },
     {
         "id": 14,
@@ -186,14 +186,14 @@
         "subtitulo": "Treze colônias anunciam a separação",
         "data": "4 de julho de 1776",
         "categoria": "História das Américas",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/1280px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg",
         "imagemDescricao": "Pintura de John Trumbull, de 1819, que representa a comissão apresentando o projeto da Declaração ao Congresso.",
         "imagemCredito": "John Trumbull / US Capitol (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
-        "descricao": "Em 4 de julho de 1776, o Congresso Continental aprovou a Declaração de Independência, anunciando que as treze colônias norte-americanas deixariam de estar sob domínio britânico.",
-        "contexto": "A decisão veio após anos de disputas sobre impostos, representação política e autoridade do Parlamento britânico. A guerra pela independência já havia começado no ano anterior.",
-        "importancia": "O documento influenciou debates posteriores sobre direitos e governo, embora suas afirmações de igualdade convivessem com a escravidão e a exclusão de grande parte da população."
+        "descricao": "Em 4 de julho de 1776, o Congresso Continental aprovou a Declaração de Independência, anunciando que as treze colônias norte-americanas deixariam de estar sob domínio britânico. O texto explicou as razões da separação e apresentou princípios sobre direitos, governo e consentimento dos governados.\n\nA declaração não encerrou a guerra, que continuou até 1783. Também não criou imediatamente um país com participação política igual para todos: mulheres, pessoas escravizadas, povos indígenas e muitos homens sem propriedade permaneceram excluídos de direitos políticos. A pintura de John Trumbull usada nesta página foi feita décadas depois e retrata a apresentação do projeto ao Congresso, não o momento exato da aprovação.",
+        "contexto": "Após a Guerra dos Sete Anos, o governo britânico tentou aumentar a arrecadação de suas colônias na América do Norte. Impostos sobre produtos e documentos, restrições comerciais e a falta de representantes coloniais no Parlamento alimentaram protestos. O lema “não há tributação sem representação” expressava uma das principais críticas.\n\nConfrontos armados começaram em 1775. Em junho de 1776, o Congresso designou uma comissão para redigir uma declaração; Thomas Jefferson escreveu a maior parte do primeiro rascunho, que foi debatido e alterado por outros representantes. A aprovação ocorreu em Filadélfia, enquanto as colônias ainda enfrentavam o exército britânico.",
+        "importancia": "A declaração ajudou a justificar a independência e tornou públicas ideias que influenciaram documentos políticos posteriores. Sua linguagem sobre igualdade e direitos foi invocada por movimentos que reivindicaram a ampliação das liberdades, inclusive por abolicionistas e defensores do sufrágio feminino.\n\nAo mesmo tempo, havia uma contradição profunda entre esses princípios e a escravidão, que continuou no novo país por décadas. A independência também ocorreu em terras habitadas por povos indígenas, cujos territórios foram progressivamente ocupados. Compreender o documento exige considerar tanto seu impacto sobre debates de governo quanto os grupos que não usufruíram imediatamente dos direitos proclamados."
     },
     {
         "id": 15,
@@ -201,14 +201,14 @@
         "subtitulo": "O vapor inaugura uma nova era ferroviária",
         "data": "27 de setembro de 1825",
         "categoria": "Revolução Industrial",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Locomotion%2C_1825.jpg/1280px-Locomotion%2C_1825.jpg",
         "imagemDescricao": "Locomotion No. 1, locomotiva a vapor da Stockton and Darlington Railway.",
         "imagemCredito": "Autor desconhecido / William Weaver Tomlinson (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Locomotion,_1825.jpg",
-        "descricao": "A Stockton and Darlington Railway, no nordeste da Inglaterra, abriu ao público com a locomotiva a vapor Locomotion No. 1 puxando um trem de passageiros e carga.",
-        "contexto": "Ferrovias e locomotivas já vinham sendo desenvolvidas para transportar carvão. A linha combinava trechos de uso público com transporte de passageiros e mercadorias.",
-        "importancia": "A viagem ajudou a demonstrar o potencial da tração a vapor no transporte ferroviário. Não foi a primeira ferrovia da história, mas marcou uma etapa importante na expansão das linhas públicas."
+        "descricao": "Em 27 de setembro de 1825, a Stockton and Darlington Railway, no nordeste da Inglaterra, abriu ao público com a locomotiva a vapor Locomotion No. 1. O trem puxou vagões de carvão e mercadorias, além de uma carruagem com passageiros. O engenheiro George Stephenson participou do desenvolvimento da locomotiva e conduziu a viagem inaugural.\n\nA linha tinha cerca de 40 quilômetros e combinava trechos com trilhos e operações diferentes. Ela foi construída principalmente para levar carvão das minas até o porto de Stockton, mas a abertura mostrou que a ferrovia também podia transportar pessoas e outros produtos.",
+        "contexto": "No início do século XIX, a Revolução Industrial aumentou a demanda por carvão, que abastecia máquinas a vapor, aquecia casas e alimentava fábricas. Minas e canais já transportavam cargas, mas os novos trilhos permitiam movimentar vagões com mais previsibilidade. Locomotivas a vapor ainda eram máquinas experimentais, e engenheiros testavam motores, trilhos e sistemas de freio.\n\nA companhia ferroviária recebeu autorização para construir uma linha que ligasse áreas de mineração a centros de comércio. George Stephenson e seu filho Robert ajudaram a projetar a locomotiva. A viagem de 1825 não foi o primeiro uso de trilhos nem a primeira locomotiva a vapor; seu destaque veio da combinação de uma linha pública com transporte regular de carga e passageiros.",
+        "importancia": "A Stockton and Darlington ajudou a demonstrar a viabilidade comercial de ferrovias movidas a vapor e influenciou projetos posteriores, como a linha entre Liverpool e Manchester, inaugurada em 1830. A expansão ferroviária reduziu o tempo de deslocamento de pessoas e mercadorias, conectou cidades e transformou a organização da indústria e do comércio.\n\nOs benefícios vieram acompanhados de custos: trilhos ocuparam terras, mudaram paisagens e afetaram comunidades próximas. A história da ferrovia também não se resume a uma única inauguração, pois diversas regiões desenvolveram tecnologias e linhas próprias. A viagem de Locomotion No. 1 é importante como parte de uma transição mais ampla para transportes mecanizados que alteraram profundamente a vida cotidiana."
     },
     {
         "id": 16,
@@ -216,16 +216,16 @@
         "subtitulo": "Uma mudança pioneira na participação política",
         "data": "19 de setembro de 1893",
         "categoria": "História dos Direitos",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/1893_New_Zealand_suffrage_petition.jpg/1280px-1893_New_Zealand_suffrage_petition.jpg",
         "imagemDescricao": "Petição de 1893 que defendia o sufrágio feminino na Nova Zelândia.",
         "imagemCredito": "AlphaLemur",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:1893_New_Zealand_suffrage_petition.jpg",
         "imagemLicenca": "https://creativecommons.org/licenses/by/4.0/",
         "imagemLicencaNome": "CC BY 4.0",
-        "descricao": "Em 19 de setembro de 1893, a Nova Zelândia aprovou a lei que permitiu às mulheres votar nas eleições parlamentares. Naquele ano, milhares já haviam assinado petições pelo sufrágio.",
-        "contexto": "A campanha foi organizada por mulheres de diferentes comunidades, com destaque para a ativista Kate Sheppard. A aprovação veio após anos de mobilização pública e pressão política.",
-        "importancia": "A Nova Zelândia tornou-se o primeiro país autogovernado a conceder às mulheres o voto em eleições nacionais. A conquista não significou igualdade política plena, mas inspirou movimentos em outros lugares."
+        "descricao": "Em 19 de setembro de 1893, o governador da Nova Zelândia sancionou uma lei que concedeu às mulheres adultas o direito de votar nas eleições parlamentares. Na eleição de novembro, dezenas de milhares de mulheres participaram pela primeira vez. O país tornou-se o primeiro Estado autogovernado a reconhecer esse direito em escala nacional.\n\nA mudança foi resultado de uma campanha longa, que envolveu reuniões públicas, petições e pressão sobre parlamentares. A imagem desta história mostra uma petição de 1893, parte do esforço coletivo que tornou a reivindicação difícil de ignorar.",
+        "contexto": "Durante o século XIX, mulheres eram excluídas de muitas decisões políticas, embora participassem ativamente de comunidades, organizações religiosas e movimentos sociais. Na Nova Zelândia, a campanha pelo voto ganhou força com grupos ligados à temperança e à reforma social. Kate Sheppard tornou-se uma das lideranças mais conhecidas, mas milhares de mulheres também organizaram reuniões e reuniram assinaturas.\n\nPetições apresentadas ao Parlamento aumentaram de tamanho a cada ano. Em 1893, uma delas reuniu mais de 30 mil assinaturas, uma demonstração de apoio público que pressionou legisladores. A campanha enfrentou oposição de grupos que temiam mudanças na vida familiar e na política, e a proposta foi aprovada após debates intensos.",
+        "importancia": "A lei de 1893 ampliou a participação democrática e serviu de referência para movimentos sufragistas em outros países. Ela permitiu que mulheres influenciassem eleições nacionais, mas não eliminou outras barreiras: candidatar-se ao Parlamento, ocupar cargos e ter acesso igual às instituições políticas continuaram sendo desafios.\n\nA conquista também não deve ser atribuída a uma única líder. Ela foi construída por mulheres de diferentes origens e comunidades, incluindo ativistas maori, que organizaram suas próprias ações políticas. A história mostra que direitos podem avançar por meio de mobilização persistente e que o reconhecimento formal é uma etapa importante, mas não encerra a luta por igualdade."
     },
     {
         "id": 17,
@@ -233,14 +233,14 @@
         "subtitulo": "Uma observação que transformou a medicina",
         "data": "28 de setembro de 1928",
         "categoria": "História da Ciência",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Penicillin_Core_v2.svg/1280px-Penicillin_Core_v2.svg.png",
         "imagemDescricao": "Diagrama da estrutura química básica das penicilinas.",
         "imagemCredito": "Innerstream (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Penicillin_Core_v2.svg",
-        "descricao": "Em seu laboratório em Londres, Alexander Fleming observou que um mofo havia impedido o crescimento de bactérias em uma placa de cultura. Ele identificou a substância como penicilina.",
-        "contexto": "Fleming publicou suas observações em 1929, mas transformar a descoberta em um medicamento utilizável exigiu anos de trabalho de outros pesquisadores, entre eles Howard Florey e Ernst Chain.",
-        "importancia": "O desenvolvimento da penicilina abriu caminho para o uso amplo de antibióticos e mudou o tratamento de muitas infecções. A descoberta também mostrou como uma observação inesperada pode levar a novas pesquisas."
+        "descricao": "Em setembro de 1928, ao retornar de férias ao laboratório do St Mary's Hospital, em Londres, Alexander Fleming percebeu que um mofo havia contaminado uma placa de cultura e impedido o crescimento de bactérias ao redor. Ele identificou o fungo como parte do gênero Penicillium e chamou de penicilina a substância que parecia bloquear as bactérias.\n\nFleming publicou suas observações em 1929, mas a penicilina ainda não era um tratamento pronto para pacientes. O material era instável e difícil de produzir em quantidade. A transformação da descoberta em medicamento exigiu novas pesquisas ao longo da década seguinte.",
+        "contexto": "Antes da penicilina, muitas infecções bacterianas podiam levar à morte, especialmente quando se espalhavam pelo sangue ou complicavam ferimentos e cirurgias. Fleming já estudava substâncias capazes de combater bactérias e havia pesquisado a lisozima, uma enzima presente em secreções humanas. Seu trabalho com culturas bacterianas ajudou a reconhecer a importância da placa contaminada.\n\nNa década de 1930, Howard Florey, Ernst Chain e outros pesquisadores da Universidade de Oxford retomaram o estudo da penicilina. Eles desenvolveram métodos para purificar e testar a substância e demonstraram sua eficácia em animais e pacientes. A produção em larga escala durante a Segunda Guerra Mundial envolveu cientistas, hospitais e fabricantes de diferentes países.",
+        "importancia": "O desenvolvimento da penicilina inaugurou uma etapa decisiva no tratamento de infecções bacterianas e contribuiu para reduzir mortes por doenças que antes eram frequentemente fatais. O medicamento também tornou mais seguras algumas cirurgias e tratamentos de ferimentos. Fleming, Florey e Chain dividiram o Nobel de Medicina de 1945 por suas contribuições.\n\nAntibióticos não tratam vírus e precisam ser usados com orientação médica. O uso inadequado favorece bactérias resistentes, um problema que reduz a eficácia de medicamentos existentes. A história da penicilina envolve observação, experimentação e colaboração científica: a descoberta inicial foi essencial, mas sua transformação em tratamento dependeu de muitos pesquisadores e de infraestrutura para produção."
     },
     {
         "id": 18,
@@ -248,16 +248,16 @@
         "subtitulo": "Um compromisso internacional após a guerra",
         "data": "10 de dezembro de 1948",
         "categoria": "História Contemporânea",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Eleanor_Roosevelt_UDHR.jpg/1280px-Eleanor_Roosevelt_UDHR.jpg",
         "imagemDescricao": "Eleanor Roosevelt segura um cartaz com o texto da Declaração Universal dos Direitos Humanos, em 1949.",
         "imagemCredito": "FDR Presidential Library & Museum",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg",
         "imagemLicenca": "https://creativecommons.org/licenses/by/2.0/",
         "imagemLicencaNome": "CC BY 2.0",
-        "descricao": "Em 10 de dezembro de 1948, a Assembleia Geral das Nações Unidas adotou a Declaração Universal dos Direitos Humanos, após a experiência devastadora da Segunda Guerra Mundial.",
-        "contexto": "Representantes de diferentes países e tradições participaram da elaboração do texto. Eleanor Roosevelt presidiu a comissão responsável por conduzir o trabalho.",
-        "importancia": "A declaração reuniu princípios sobre direitos e liberdades fundamentais e tornou-se uma referência internacional. Ela não é, por si só, um tratado, mas influenciou leis e acordos posteriores."
+        "descricao": "Em 10 de dezembro de 1948, a Assembleia Geral das Nações Unidas adotou a Declaração Universal dos Direitos Humanos, em Paris. O documento reuniu 30 artigos que descrevem direitos e liberdades considerados fundamentais, como a vida, a segurança, a educação e a proteção contra a tortura e a discriminação.\n\nA votação foi aprovada sem votos contrários, embora alguns países tenham se abstido. A declaração não foi criada como um tratado internacional, mas apresentou uma referência comum para governos e sociedades discutirem a dignidade humana depois da guerra.",
+        "contexto": "A Segunda Guerra Mundial e as atrocidades cometidas durante o conflito estimularam a criação da ONU em 1945. Os países fundadores comprometeram-se a promover a paz e a cooperação, mas ainda era necessário definir princípios concretos sobre direitos individuais. A Comissão de Direitos Humanos reuniu representantes de diferentes países, sistemas políticos e tradições culturais.\n\nEleanor Roosevelt, representante dos Estados Unidos e presidente da comissão, ajudou a conduzir as negociações. René Cassin, Charles Malik, Peng Chun Chang, John Humphrey e muitos outros também tiveram papéis importantes. O texto foi revisado por delegações de vários países antes de chegar à Assembleia Geral para votação.",
+        "importancia": "A declaração tornou-se um marco internacional ao afirmar que todas as pessoas possuem direitos, independentemente de nacionalidade, origem ou crença. Ela inspirou constituições, leis e tratados posteriores e é usada por organizações e movimentos que denunciam abusos e defendem proteção legal. Seus 30 artigos abordam liberdades civis e políticas, além de direitos sociais, econômicos e culturais.\n\nO documento, por si só, não é um tratado que obrigue juridicamente cada Estado da mesma forma que uma convenção ratificada. A aplicação dos princípios depende de leis, instituições e ações concretas. Ainda assim, a declaração criou uma linguagem compartilhada para cobrar responsabilidades dos governos e discutir os limites do poder estatal."
     },
     {
         "id": 19,
@@ -265,16 +265,16 @@
         "subtitulo": "Yuri Gagarin completa uma órbita da Terra",
         "data": "12 de abril de 1961",
         "categoria": "Exploração Espacial",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/50_years_of_human_spaceflight_%28365-101%29_-_Flickr_-_Robert_Couse-Baker.jpg/1280px-50_years_of_human_spaceflight_%28365-101%29_-_Flickr_-_Robert_Couse-Baker.jpg",
         "imagemDescricao": "Composição comemorativa dos 50 anos do primeiro voo espacial humano, com Yuri Gagarin em treinamento e imagens do espaço.",
         "imagemCredito": "Robert Couse-Baker (CC BY 2.0)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:50_years_of_human_spaceflight_(365-101)_-_Flickr_-_Robert_Couse-Baker.jpg",
         "imagemLicenca": "https://creativecommons.org/licenses/by/2.0/",
         "imagemLicencaNome": "CC BY 2.0",
-        "descricao": "A bordo da nave Vostok 1, o cosmonauta soviético Yuri Gagarin tornou-se o primeiro ser humano a viajar ao espaço e a completar uma órbita ao redor da Terra.",
-        "contexto": "A missão durou cerca de 108 minutos e ocorreu durante a corrida espacial entre a União Soviética e os Estados Unidos, em plena Guerra Fria.",
-        "importancia": "O voo demonstrou que seres humanos podiam viajar ao espaço e voltar em segurança, acelerando a exploração espacial tripulada e a competição tecnológica entre as duas potências."
+        "descricao": "Em 12 de abril de 1961, Yuri Gagarin foi lançado ao espaço a bordo da Vostok 1, tornando-se o primeiro ser humano a completar uma órbita da Terra. O voo durou cerca de 108 minutos. Durante a missão, Gagarin relatou o que via pela janela e observou as condições de ausência de peso.\n\nA cápsula retornou à atmosfera e pousou em território soviético. Gagarin ejetou-se da nave a grande altitude e desceu de paraquedas, um detalhe que permaneceu em segredo por algum tempo porque as regras esportivas da época exigiam que o piloto pousasse junto com a aeronave.",
+        "contexto": "A missão foi planejada pela União Soviética como parte de seu programa espacial, desenvolvido após a Segunda Guerra Mundial. Engenheiros precisavam criar uma cápsula que resistisse ao lançamento, mantivesse o cosmonauta vivo e retornasse à Terra. A Vostok foi lançada por um foguete de múltiplos estágios, e muitos sistemas funcionavam automaticamente, embora Gagarin pudesse assumir o controle em uma emergência.\n\nO voo ocorreu durante a Guerra Fria, quando Estados Unidos e União Soviética competiam em ciência, tecnologia e influência internacional. Em 1957, os soviéticos haviam colocado o Sputnik em órbita; em 1961, o sucesso de Gagarin demonstrou que humanos também podiam viajar ao espaço.",
+        "importancia": "A viagem provou que uma pessoa podia sobreviver ao lançamento, permanecer em órbita e retornar à Terra. Gagarin foi recebido como herói na União Soviética e tornou-se uma figura internacional, visitando diversos países. O feito pressionou os Estados Unidos a acelerar seu programa tripulado e contribuiu para a sequência de missões que culminou nas viagens Apollo à Lua.\n\nA exploração espacial envolve riscos e exige sistemas complexos, treinamento e cooperação entre milhares de profissionais. O voo da Vostok 1 marcou uma etapa decisiva, mas não resolveu todos os desafios técnicos: missões posteriores precisaram desenvolver acoplagem, atividades extraveiculares e estadias mais longas. A data de 12 de abril é lembrada internacionalmente como um marco da história da exploração espacial."
     },
     {
         "id": 20,
@@ -282,16 +282,16 @@
         "subtitulo": "Um passo decisivo para encerrar o apartheid",
         "data": "26 a 29 de abril de 1994",
         "categoria": "História da África",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/1280px-Nelson_Mandela_1994.jpg",
         "imagemDescricao": "Nelson Mandela em sua primeira viagem aos Estados Unidos como presidente sul-africano, em 1994.",
         "imagemCredito": "Kingkongphoto & www.celebrity-photos.com (CC BY-SA 2.0)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
         "imagemLicenca": "https://creativecommons.org/licenses/by-sa/2.0/",
         "imagemLicencaNome": "CC BY-SA 2.0",
-        "descricao": "Entre 26 e 29 de abril de 1994, pessoas de diferentes grupos raciais puderam votar nas primeiras eleições nacionais sul-africanas sob sufrágio universal. Nelson Mandela foi eleito presidente.",
-        "contexto": "A votação ocorreu após décadas de apartheid, sistema de segregação racial e privação de direitos. A transição foi negociada em meio a conflitos e mobilização popular.",
-        "importancia": "A eleição encerrou o governo baseado no apartheid e marcou a criação de uma democracia multirracial. A mudança política não eliminou as profundas desigualdades sociais herdadas do regime."
+        "descricao": "Entre 26 e 29 de abril de 1994, milhões de sul-africanos participaram das primeiras eleições nacionais sob sufrágio universal, sem a exclusão racial imposta pelo apartheid. Filas se formaram em locais de votação pelo país. O Congresso Nacional Africano, liderado por Nelson Mandela, venceu, e ele tomou posse como presidente em maio.\n\nA eleição foi o resultado de negociações difíceis e de décadas de resistência, protestos, organizações comunitárias e pressão internacional. Para muitas pessoas, votar pela primeira vez representou uma mudança concreta na relação com o Estado e uma esperança de participação política igualitária.",
+        "contexto": "O apartheid foi um sistema institucionalizado de segregação racial que restringiu direitos, deslocou comunidades e reservou poder político à minoria branca. A resistência incluiu movimentos, sindicatos, organizações religiosas e protestos populares. Nelson Mandela, ativista do Congresso Nacional Africano, passou 27 anos preso e tornou-se um símbolo internacional da luta contra o regime.\n\nNo início dos anos 1990, negociações entre o governo e representantes da oposição abriram caminho para mudanças constitucionais. O processo foi marcado por violência política e por divergências sobre como dividir o poder. A nova eleição permitiu que cidadãos de diferentes grupos raciais escolhessem representantes em uma votação nacional comum.",
+        "importancia": "A votação de 1994 encerrou o monopólio político branco e estabeleceu uma democracia multirracial. A transição permitiu a criação de novas instituições e, posteriormente, de uma constituição que ampliou a proteção de direitos. A presidência de Mandela ficou associada a esforços para promover reconciliação, ainda que o país continuasse enfrentando tensões e disputas sobre justiça.\n\nA mudança política não eliminou desigualdades econômicas, pobreza ou os efeitos duradouros da segregação. O acesso à terra, à educação e ao emprego permaneceu distribuído de forma desigual. A eleição é um marco de transformação democrática, mas também evidencia que conquistar igualdade perante a lei não basta para superar todas as consequências de um sistema discriminatório."
     },
     {
         "id": 21,
@@ -299,13 +299,13 @@
         "subtitulo": "Uma grande mobilização pelos direitos civis",
         "data": "28 de agosto de 1963",
         "categoria": "História dos Direitos Civis",
-        "tempoLeitura": "3 minutos",
+        "tempoLeitura": "2 minutos",
         "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg/1280px-Civil_rights_march_on_Washington%2C_D.C._from_Lincoln_%28cropped%29.jpg",
         "imagemDescricao": "Multidão reunida diante do Lincoln Memorial durante a Marcha sobre Washington de 1963.",
         "imagemCredito": "Rowland Scherman / Library of Congress (domínio público)",
         "imagemFonte": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
-        "descricao": "Em 28 de agosto de 1963, mais de 200 mil pessoas marcharam em Washington, nos Estados Unidos, por empregos, liberdade e direitos civis. Martin Luther King Jr. fez ali seu discurso \"Eu tenho um sonho\".",
-        "contexto": "A mobilização foi organizada por líderes e grupos do movimento por direitos civis, que denunciaram a segregação e a discriminação racial. A manifestação ocorreu no Lincoln Memorial.",
-        "importancia": "A marcha ampliou a pressão pública por mudanças e contribuiu para o ambiente político que levou à aprovação da Lei dos Direitos Civis de 1964 e da Lei do Direito ao Voto de 1965."
+        "descricao": "Em 28 de agosto de 1963, mais de 200 mil pessoas participaram da Marcha sobre Washington por Trabalho e Liberdade, na capital dos Estados Unidos. A multidão reuniu ativistas, trabalhadores, líderes religiosos e organizações que exigiam empregos, igualdade e o fim da segregação racial.\n\nNo Lincoln Memorial, Martin Luther King Jr. fez o discurso conhecido como “Eu tenho um sonho”. A marcha foi uma manifestação pacífica, mas ocorreu num país marcado por violência racial e por leis que separavam pessoas negras e brancas em escolas, transportes e espaços públicos.",
+        "contexto": "A mobilização foi organizada por uma coalizão de grupos de direitos civis, sindicatos e lideranças, incluindo A. Philip Randolph, Bayard Rustin, Martin Luther King Jr. e John Lewis. O movimento reivindicava o cumprimento de direitos constitucionais e denunciava a discriminação no emprego, na educação e no acesso ao voto.\n\nA marcha aconteceu durante a campanha de Birmingham e após protestos em várias cidades. Os organizadores negociaram com o governo e planejaram transporte, segurança e discursos para uma multidão muito grande. A presença de participantes de diferentes regiões e origens tornou o evento um dos maiores atos políticos realizados na capital até então.",
+        "importancia": "A marcha ampliou a atenção pública e política para as demandas do movimento por direitos civis. Ela ajudou a criar pressão para a aprovação da Lei dos Direitos Civis de 1964, que proibiu diversas formas de discriminação, e da Lei do Direito ao Voto de 1965, que protegeu o acesso às urnas. Essas leis foram conquistas importantes, embora sua aplicação tenha enfrentado resistência.\n\nO evento também mostrou a capacidade de organizações distintas trabalharem juntas em torno de objetivos comuns. Ainda assim, os participantes não defendiam uma única pauta: alguns destacavam emprego e salários, outros a segregação e o direito ao voto. A marcha é lembrada tanto pelos discursos quanto pela mobilização coletiva que contribuiu para mudanças legais e continuou inspirando campanhas por igualdade."
     }
 ]

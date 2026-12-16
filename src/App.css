@@ -279,6 +279,7 @@
 
 .featured-image-wrap {
   position: relative;
+  align-self: start;
   min-height: 570px;
   overflow: hidden;
   background: #e7e2d9;
@@ -421,15 +422,21 @@
 
 .context-label {
   margin-bottom: 9px;
-  font-size: 0.5rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
   letter-spacing: 1.4px;
 }
 
 .context-block p {
   margin: 0;
   color: #77756e;
-  font-size: 0.6875rem;
-  line-height: 1.75;
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+
+.context-block p + p,
+.story-description + .story-description {
+  margin-top: 0.8em;
 }
 
 .importance-block {
@@ -930,20 +937,20 @@
   }
 
   .context-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+    grid-template-columns: 1fr;
+    gap: 16px;
     margin-top: 19px;
     padding-top: 17px;
   }
 
   .importance-block {
-    padding: 0 0 0 13px;
-    border-top: 0;
-    border-left: 1px solid var(--line);
+    padding: 14px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
   }
 
   .context-block p {
-    font-size: 0.625rem;
+    font-size: 0.875rem;
   }
 
   .story-controls {
