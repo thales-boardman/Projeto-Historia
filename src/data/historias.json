@@ -7,7 +7,9 @@
         "categoria": "Roma Antiga",
         "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Morte de Julio.jpg",
-        "descricao": "Júlio César foi assassinado por um grupo de senadores liderados por Brutus."
+        "descricao": "Em 15 de março de 44 a.C., Júlio César foi morto no Senado romano por um grupo de conspiradores, entre eles Bruto e Cássio.",
+        "contexto": "A República Romana atravessava uma crise. As vitórias militares de César e sua concentração de poder preocupavam parte do Senado, que temia o fim das instituições republicanas.",
+        "importancia": "O assassinato não restaurou a República: provocou novas guerras civis e abriu caminho para o Império Romano, inaugurado por Augusto."
     },
 
 
@@ -20,7 +22,9 @@
         "categoria": "História Moderna",
         "tempoLeitura": "3 minutos",
         "imagem": "/imagens/Queda do Muro de Berlim.png",
-        "descricao": "A queda do muro marcou a reunificação da Alemanha."
+        "descricao": "Na noite de 9 de novembro de 1989, a abertura dos postos de passagem entre Berlim Oriental e Ocidental levou milhares de pessoas às ruas e ao muro.",
+        "contexto": "Construído em 1961, o Muro de Berlim separava famílias e simbolizava a divisão da Alemanha e da Europa durante a Guerra Fria.",
+        "importancia": "A abertura do muro acelerou a reunificação alemã, concluída em 1990, e tornou-se um símbolo das mudanças políticas que transformaram a Europa."
     },
 
     {
@@ -31,7 +35,9 @@
         "categoria": "Exploração Espacial",
         "tempoLeitura": "3 minutos",
         "imagem": "/imagens/Chegada do Homem à Lua.jpg",
-        "descricao": "A missão Apollo 11 levou os primeiros seres humanos à Lua."
+        "descricao": "Em 20 de julho de 1969, Neil Armstrong e Buzz Aldrin caminharam na superfície lunar, enquanto Michael Collins permaneceu em órbita. A missão Apollo 11 foi realizada pela NASA.",
+        "contexto": "A chegada à Lua aconteceu durante a corrida espacial entre Estados Unidos e União Soviética, em meio à disputa tecnológica e política da Guerra Fria.",
+        "importancia": "A missão demonstrou capacidades inéditas de engenharia e ampliou o conhecimento científico sobre a Lua, inspirando gerações de pesquisadores."
     },
 
     {
@@ -42,7 +48,9 @@
         "categoria": "História do Brasil",
         "tempoLeitura": "2 minutos",
         "imagem": "/imagens/Descobrimento do Brasil.jpg",
-        "descricao": "A expedição comandada por Pedro Álvares Cabral chegou ao território que seria chamado de Brasil."
+        "descricao": "Em 22 de abril de 1500, a frota portuguesa comandada por Pedro Álvares Cabral avistou o litoral do território que viria a ser o Brasil, onde já viviam diversos povos indígenas.",
+        "contexto": "A expedição integrava as viagens marítimas portuguesas que conectavam a Europa a rotas comerciais na África e na Ásia. O contato marcou o início da colonização portuguesa.",
+        "importancia": "O encontro deu início a profundas transformações para os povos originários e à formação histórica do Brasil, marcada por disputas, exploração e diversidade cultural."
     },
     {
         "id": 5,
@@ -52,7 +60,9 @@
         "categoria": "História Moderna",
         "tempoLeitura": "4 minutos",
         "imagem": "/imagens/Revolucao Francesa.jpg",
-        "descricao": "A tomada da Bastilha marcou o início da Revolução Francesa e transformou a política europeia."
+        "descricao": "Em 14 de julho de 1789, habitantes de Paris tomaram a Bastilha, uma fortaleza e prisão que simbolizava o poder real. O episódio tornou-se um marco da Revolução Francesa.",
+        "contexto": "A França enfrentava uma grave crise financeira e social. A desigualdade entre os grupos sociais e a insatisfação com a monarquia alimentavam a mobilização popular.",
+        "importancia": "A Revolução transformou as estruturas políticas francesas e difundiu ideias de cidadania e direitos, embora seus rumos tenham mudado muitas vezes ao longo dos anos."
     },
     {
         "id": 6,
@@ -62,7 +72,9 @@
         "categoria": "História do Brasil",
         "tempoLeitura": "3 minutos",
         "imagem": "/imagens/Independencia do Brasil.jpg",
-        "descricao": "Dom Pedro I proclamou a independência do Brasil às margens do riacho Ipiranga."
+        "descricao": "Em 7 de setembro de 1822, Dom Pedro declarou a separação política do Brasil de Portugal. O processo de independência envolveu disputas que se estenderam por diferentes regiões.",
+        "contexto": "A relação entre as Cortes portuguesas e o governo instalado no Brasil se deteriorou após o retorno de Dom João VI a Portugal. Grupos locais defendiam maior autonomia.",
+        "importancia": "A independência criou um Estado brasileiro separado de Portugal, mas manteve a monarquia e a escravidão, que só seria abolida décadas depois, em 1888."
     },
     {
         "id": 7,
@@ -72,7 +84,9 @@
         "categoria": "Idade Média",
         "tempoLeitura": "4 minutos",
         "imagem": "/imagens/Queda de Constantinopla.png",
-        "descricao": "Os otomanos conquistaram Constantinopla, encerrando o Império Bizantino e marcando o fim da Idade Média para muitos historiadores."
+        "descricao": "Em 29 de maio de 1453, tropas otomanas comandadas pelo sultão Mehmed II conquistaram Constantinopla, capital do Império Bizantino.",
+        "contexto": "O Império Bizantino havia perdido grande parte de seus territórios e enfrentava o avanço otomano. A cidade, apesar de suas muralhas, estava isolada e com poucos recursos.",
+        "importancia": "A conquista encerrou o Império Bizantino e consolidou o poder otomano na região. Sua importância histórica é ampla, embora a data seja apenas uma das convenções usadas para marcar o fim da Idade Média."
     }
 
 ]

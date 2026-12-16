@@ -1,16 +1,44 @@
-# React + Vite
+# História Hoje
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Uma aplicação para descobrir acontecimentos históricos e entender como eles continuam presentes no nosso cotidiano.
 
-Currently, two official plugins are available:
+## O que já funciona
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Leitura de sete acontecimentos, com data, categoria, contexto e importância histórica.
+- Navegação circular e escolha de um acontecimento aleatório.
+- Biblioteca com todos os acontecimentos.
+- Favoritos salvos no `localStorage` do navegador.
+- Layout responsivo para celular e computador.
 
-## React Compiler
+## Executar localmente
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+É necessário ter Node.js instalado.
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Para validar a versão de produção:
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Tecnologias
+
+- React e Vite
+- JavaScript, HTML e CSS
+- JSON local como fonte inicial dos acontecimentos
+
+Os dados ficam em `src/data/historias.json`. Os favoritos são locais ao navegador e não exigem conta.
+
+## Publicação
+
+O workflow do GitHub Actions publica o conteúdo de `dist` no GitHub Pages quando há alterações na branch `main`. O endereço do site fica na seção **Settings → Pages** do repositório.
+
+## Próximas etapas
+
+React Router, API REST com Node.js e Express, banco MySQL e autenticação podem ser adicionados gradualmente, mantendo a aplicação simples enquanto esses recursos ainda não existem.

@@ -1,83 +1,73 @@
-
+import { caminhoImagem } from "../utils/assetPath";
 
 function HistoryCard({
     historia,
-    proximaHistoria,
-    historiaAnterior,
+    indice,
+    quantidade,
+    favorita,
+    alternarFavorito,
+    aoSelecionar,
     historiaAleatoria,
 }) {
-
-
-  console.log(historia.titulo);
     return (
-
-        
-
-<div className="container">
-
-    <div className="imagem">
-
-        <img src={historia.imagem} alt={historia.titulo} />
-
-        <div className="info">
-
-            <p>{historia.data}</p>
-            <p>{historia.categoria}</p>
-            <p>Leitura: {historia.tempoLeitura}</p>
-
-        </div>
-
-    </div>
-
-    <div className="texto">
-
-        <h1>{historia.titulo}</h1>
-
-        <h3>{historia.subtitulo}</h3>
-
-        <p>{historia.descricao}</p>
-
-        <p>
-
-           Mudar
-
-        </p>
-
-        <div className="caixa">
-
-            <h2>Por que isso importa?</h2>
-
-            <p>
-
-                Mudar
-
-            </p>
-
-        </div>
-
-        <div className="botoes">
-        <button onClick={historiaAnterior}>
-    Anterior
-        </button>
-
-        <button>❤ Favoritar</button>
-
-        <button onClick={proximaHistoria}>
-    Próximo
-        </button>
-
-        <button onClick={historiaAleatoria}>
-    🎲 Aleatória
-        </button>
-
-        </div>
-
-    </div>
-
-</div>
-
+        <article className="featured-card">
+            <div className="featured-image-wrap">
+                <img className="featured-image" src={caminhoImagem(historia.imagem)} alt={historia.titulo} />
+                <span className="image-caption">ARQUIVO HISTÓRICO</span>
+                <button
+                    className={`favorite-button${favorita ? " is-favorite" : ""}`}
+                    type="button"
+                    onClick={alternarFavorito}
+                    aria-label={favorita ? "Remover dos favoritos" : "Adicionar aos favoritos"}
+                    aria-pressed={favorita}
+                >
+                    <span aria-hidden="true">{favorita ? "♥" : "♡"}</span>
+                </button>
+            </div>
+            <div className="featured-content">
+                <div className="story-meta">
+                    <span className="meta-date">{historia.data}</span>
+                    <span className="meta-separator" aria-hidden="true">·</span>
+                    <span>{historia.categoria}</span>
+                    <span className="meta-reading">{historia.tempoLeitura} de leitura</span>
+                </div>
+                <h3 className="story-title">{historia.titulo}</h3>
+                <p className="story-subtitle">{historia.subtitulo}</p>
+                <p className="story-description">{historia.descricao}</p>
+                <div className="context-grid">
+                    <div className="context-block">
+                        <span className="context-label">O CONTEXTO</span>
+                        <p>{historia.contexto}</p>
+                    </div>
+                    <div className="context-block importance-block">
+                        <span className="context-label">POR QUE IMPORTA</span>
+                        <p>{historia.importancia}</p>
+                    </div>
+                </div>
+                <div className="story-controls">
+                    <button
+                        className="arrow-button"
+                        type="button"
+                        onClick={() => aoSelecionar((indice - 1 + quantidade) % quantidade)}
+                        aria-label="Acontecimento anterior"
+                    >
+                        ←
+                    </button>
+                    <button className="random-button" type="button" onClick={historiaAleatoria}>
+                        <span aria-hidden="true">✳</span> Surpreenda-me
+                    </button>
+                    <button
+                        className="arrow-button"
+                        type="button"
+                        onClick={() => aoSelecionar((indice + 1) % quantidade)}
+                        aria-label="Próximo acontecimento"
+                    >
+                        →
+                    </button>
+                </div>
+            </div>
+        </article>
     );
-
 }
 
 export default HistoryCard;

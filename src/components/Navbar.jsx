@@ -1,27 +1,37 @@
-function Navbar() {
+const links = [
+    { id: "inicio", label: "Início" },
+    { id: "historias", label: "Explorar" },
+    { id: "favoritos", label: "Favoritos" },
+];
+
+function Navbar({ pagina, navegar, quantidadeFavoritos }) {
     return (
-        <header>
-
-    <div className="logo">
-        <h2>História Viva</h2>
-        <span>Aprenda com o passado</span>
-    </div>
-
-    <nav>
-
-        <a href="#">Início</a>
-        <a href="#">Categorias</a>
-        <a href="#">Linha do Tempo</a>
-        <a href="#">Favoritos</a>
-
-    </nav>
-
-    <div className="login">
-        Entrar / Criar conta
-    </div>
-
-</header>
-
+        <header className="site-header">
+            <a className="brand" href="#inicio" onClick={() => navegar("inicio")} aria-label="História Hoje — página inicial">
+                <span className="brand-mark" aria-hidden="true">H<span>.</span></span>
+                <span className="brand-copy">
+                    <strong>HISTÓRIA HOJE</strong>
+                    <small>O passado em perspectiva</small>
+                </span>
+            </a>
+            <nav className="main-nav" aria-label="Navegação principal">
+                {links.map((link) => (
+                    <button
+                        className={`nav-link${pagina === link.id ? " active" : ""}`}
+                        key={link.id}
+                        type="button"
+                        onClick={() => navegar(link.id)}
+                        aria-current={pagina === link.id ? "page" : undefined}
+                    >
+                        {link.label}
+                        {link.id === "favoritos" && quantidadeFavoritos > 0 && (
+                            <span className="nav-count">{quantidadeFavoritos}</span>
+                        )}
+                    </button>
+                ))}
+            </nav>
+            <span className="header-note"><span className="status-dot" /> UMA HISTÓRIA POR VEZ</span>
+        </header>
     );
 }
 
