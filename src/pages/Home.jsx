@@ -1,4 +1,5 @@
 import HistoryCard from "../components/HistoryCard";
+import QuoteCarousel from "../components/QuoteCarousel";
 
 function Home({ historia, indice, quantidade, favorita, alternarFavorito, aoSelecionar }) {
     function historiaAleatoria() {
@@ -37,11 +38,7 @@ function Home({ historia, indice, quantidade, favorita, alternarFavorito, aoSele
                     historiaAleatoria={historiaAleatoria}
                 />
             </section>
-            <section className="reading-note" aria-label="Sobre o projeto">
-                <span className="reading-note-mark" aria-hidden="true">“</span>
-                <p>O passado não está distante. Ele vive nas ideias, nos lugares e nas escolhas que ainda fazem parte do nosso presente.</p>
-                <span className="reading-note-caption">HISTÓRIA HOJE · CURIOSIDADE PARA TODOS OS DIAS</span>
-            </section>
+            <QuoteCarousel />
         </main>
     );
 }

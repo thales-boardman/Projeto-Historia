@@ -4,11 +4,18 @@ const links = [
     { id: "favoritos", label: "Favoritos" },
 ];
 
-function Navbar({ pagina, navegar, quantidadeFavoritos }) {
+const tamanhosTexto = [
+    { id: "small", label: "Pequeno" },
+    { id: "medium", label: "Médio" },
+    { id: "large", label: "Grande" },
+    { id: "extra-large", label: "Extra grande" },
+];
+
+function Navbar({ pagina, navegar, quantidadeFavoritos, tamanhoTexto, definirTamanhoTexto }) {
     return (
         <header className="site-header">
             <a className="brand" href="#inicio" onClick={() => navegar("inicio")} aria-label="História Hoje — página inicial">
-                <span className="brand-mark" aria-hidden="true">H<span>.</span></span>
+                <span className="brand-mark" aria-hidden="true">H</span>
                 <span className="brand-copy">
                     <strong>HISTÓRIA HOJE</strong>
                     <small>O passado em perspectiva</small>
@@ -30,7 +37,25 @@ function Navbar({ pagina, navegar, quantidadeFavoritos }) {
                     </button>
                 ))}
             </nav>
-            <span className="header-note"><span className="status-dot" /> UMA HISTÓRIA POR VEZ</span>
+            <div className="header-tools">
+                <div className="text-size-control" role="group" aria-label="Tamanho do texto">
+                    <span className="text-size-label">TEXTO</span>
+                    {tamanhosTexto.map((tamanho, index) => (
+                        <button
+                            className={`text-size-button${tamanhoTexto === tamanho.id ? " active" : ""}`}
+                            key={tamanho.id}
+                            type="button"
+                            onClick={() => definirTamanhoTexto(tamanho.id)}
+                            aria-label={`Tamanho ${tamanho.label}`}
+                            aria-pressed={tamanhoTexto === tamanho.id}
+                            title={tamanho.label}
+                        >
+                            <span aria-hidden="true" style={{ fontSize: `${12 + index * 2}px` }}>A</span>
+                        </button>
+                    ))}
+                </div>
+                <span className="header-note"><span className="status-dot" /> UMA HISTÓRIA POR VEZ</span>
+            </div>
         </header>
     );
 }

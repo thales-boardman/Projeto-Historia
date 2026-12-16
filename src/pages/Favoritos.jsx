@@ -20,6 +20,18 @@ function Favoritos({ historias, favoritos, alternarFavorito, abrirHistoria }) {
                                 <span className="tile-index">{String(index + 1).padStart(2, "0")}</span>
                             </button>
                             <div className="tile-copy">
+                                {historia.imagemFonte && (
+                                    <div className="tile-image-credit">
+                                        <a href={historia.imagemFonte} target="_blank" rel="noreferrer">
+                                            Imagem: {historia.imagemCredito}
+                                        </a>
+                                        {historia.imagemLicenca && (
+                                            <a href={historia.imagemLicenca} target="_blank" rel="noreferrer">
+                                                · Licença {historia.imagemLicencaNome}
+                                            </a>
+                                        )}
+                                    </div>
+                                )}
                                 <p className="tile-meta">{historia.data}<span>·</span>{historia.categoria}</p>
                                 <button className="tile-title" type="button" onClick={() => abrirHistoria(historia.id)}>{historia.titulo}</button>
                                 <p className="tile-subtitle">{historia.subtitulo}</p>

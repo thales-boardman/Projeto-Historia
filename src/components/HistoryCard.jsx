@@ -12,8 +12,21 @@ function HistoryCard({
     return (
         <article className="featured-card">
             <div className="featured-image-wrap">
-                <img className="featured-image" src={caminhoImagem(historia.imagem)} alt={historia.titulo} />
-                <span className="image-caption">ARQUIVO HISTÓRICO</span>
+                <img className="featured-image" src={caminhoImagem(historia.imagem)} alt={historia.imagemDescricao || historia.titulo} />
+                {historia.imagemFonte ? (
+                    <div className="image-caption image-credit">
+                        <a href={historia.imagemFonte} target="_blank" rel="noreferrer">
+                            Imagem: {historia.imagemCredito}
+                        </a>
+                        {historia.imagemLicenca && (
+                            <a className="image-license" href={historia.imagemLicenca} target="_blank" rel="noreferrer">
+                                Licença {historia.imagemLicencaNome}
+                            </a>
+                        )}
+                    </div>
+                ) : (
+                    <span className="image-caption">ARQUIVO HISTÓRICO</span>
+                )}
                 <button
                     className={`favorite-button${favorita ? " is-favorite" : ""}`}
                     type="button"

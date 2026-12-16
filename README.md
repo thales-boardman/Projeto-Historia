@@ -4,10 +4,12 @@ Uma aplicação para descobrir acontecimentos históricos e entender como eles c
 
 ## O que já funciona
 
-- Leitura de sete acontecimentos, com data, categoria, contexto e importância histórica.
+- Leitura de doze acontecimentos, com data, categoria, contexto e importância histórica.
 - Navegação circular e escolha de um acontecimento aleatório.
 - Biblioteca com todos os acontecimentos.
 - Favoritos salvos no `localStorage` do navegador.
+- Controle de texto com quatro tamanhos, também salvo no navegador.
+- Citações históricas que alternam automaticamente e mostram autoria, data e fonte.
 - Layout responsivo para celular e computador.
 
 ## Executar localmente
@@ -33,7 +35,7 @@ npm run preview
 - JavaScript, HTML e CSS
 - JSON local como fonte inicial dos acontecimentos
 
-Os dados ficam em `src/data/historias.json`. Os favoritos são locais ao navegador e não exigem conta.
+Os acontecimentos ficam em `src/data/historias.json`; as citações e suas fontes estão em `src/data/citacoes.json`. Os favoritos e a preferência de tamanho do texto ficam salvos no navegador e não exigem conta. Os créditos e as licenças das imagens de terceiros aparecem junto às respectivas imagens.
 
 ## Publicação
 

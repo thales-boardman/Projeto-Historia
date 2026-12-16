@@ -1,0 +1,30 @@
+[
+    {
+        "texto": "A única coisa que devemos temer é o próprio medo.",
+        "autor": "Franklin D. Roosevelt",
+        "data": "4 de março de 1933",
+        "fonte": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1933-first-inaugural-address",
+        "creditoFonte": "Discurso de posse · Miller Center · Tradução livre"
+    },
+    {
+        "texto": "Eu tenho um sonho.",
+        "autor": "Martin Luther King Jr.",
+        "data": "28 de agosto de 1963",
+        "fonte": "https://kinginstitute.stanford.edu/i-have-dream",
+        "creditoFonte": "Instituto de Pesquisa e Educação Martin Luther King Jr. · Stanford"
+    },
+    {
+        "texto": "Um pequeno passo para um homem, um salto gigantesco para a humanidade.",
+        "autor": "Neil Armstrong",
+        "data": "20 de julho de 1969",
+        "fonte": "https://apollojournals.org/alsj/a11/a11trans.html",
+        "creditoFonte": "Transcrição da missão Apollo 11 · Tradução livre"
+    },
+    {
+        "texto": "Consideramos estas verdades autoevidentes: que todos os homens são criados iguais.",
+        "autor": "Thomas Jefferson",
+        "data": "4 de julho de 1776",
+        "fonte": "https://www.archives.gov/founding-docs/declaration-transcript",
+        "creditoFonte": "Declaração de Independência · National Archives · Tradução livre"
+    }
+]
