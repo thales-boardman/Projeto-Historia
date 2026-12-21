@@ -1,14 +1,69 @@
 const API_BASE_URL = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "") || "";
+const API_ROOT = API_BASE_URL || "/api";
 
 export const isApiConfigured = Boolean(API_BASE_URL);
 
 async function getJson(path) {
-    const response = await fetch(`${API_BASE_URL}${path}`);
+    return requestJson(`${API_BASE_URL}${path}`);
+}
+
+async function requestJson(url, options) {
+    const response = await fetch(url, options);
     if (!response.ok) {
-        throw new Error(`A API respondeu com o status ${response.status}.`);
+        let message = `A API respondeu com o status ${response.status}.`;
+        try {
+            const body = await response.json();
+            if (typeof body.error === "string") message = body.error;
+        } catch (error) {
+            if (!(error instanceof SyntaxError)) throw error;
+        }
+        const apiError = new Error(message);
+        apiError.status = response.status;
+        throw apiError;
     }
 
+    if (response.status === 204) return null;
     return response.json();
+}
+
+function authRequest(path, options = {}, token) {
+    return requestJson(`${API_ROOT}/auth${path}`, {
+        ...options,
+        headers: {
+            ...(options.body ? { "Content-Type": "application/json" } : {}),
+            ...(token ? { Authorization: `Bearer ${token}` } : {}),
+            ...options.headers,
+        },
+    });
+}
+
+export function registrarConta(email, password) {
+    return authRequest("/register", {
+        method: "POST",
+        body: JSON.stringify({ email, password }),
+    });
+}
+
+export function entrarNaConta(email, password) {
+    return authRequest("/login", {
+        method: "POST",
+        body: JSON.stringify({ email, password }),
+    });
+}
+
+export function carregarSessao(token) {
+    return authRequest("/me", {}, token);
+}
+
+export function salvarFavoritos(favorites, token) {
+    return authRequest("/favorites", {
+        method: "PUT",
+        body: JSON.stringify({ favorites }),
+    }, token);
+}
+
+export function sairDaConta(token) {
+    return authRequest("/session", { method: "DELETE" }, token);
 }
 
 export async function carregarConteudo() {

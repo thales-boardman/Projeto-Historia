@@ -1,6 +1,6 @@
 import { caminhoImagem } from "../utils/assetPath";
 
-function Favoritos({ historias, favoritos, alternarFavorito, abrirHistoria }) {
+function Favoritos({ historias, favoritos, alternarFavorito, abrirHistoria, usuario, abrirLogin }) {
     const historiasFavoritas = historias.filter((historia) => favoritos.includes(historia.id));
 
     return (
@@ -8,8 +8,17 @@ function Favoritos({ historias, favoritos, alternarFavorito, abrirHistoria }) {
             <div className="collection-intro">
                 <p className="eyebrow"><span className="eyebrow-line" /> SUA COLEÇÃO PESSOAL</p>
                 <h1>Momentos para<br /><em>guardar por perto.</em></h1>
-                <p className="intro-copy">As histórias que você marcou como favoritas ficam reunidas aqui, neste dispositivo.</p>
+                <p className="intro-copy">
+                    {usuario
+                        ? `Favoritos salvos na conta ${usuario.email}. Entre em qualquer dispositivo para encontrá-los.`
+                        : "As histórias que você marcou como favoritas ficam reunidas aqui, neste dispositivo."}
+                </p>
                 <span className="collection-total">{String(historiasFavoritas.length).padStart(2, "0")} FAVORITOS</span>
+                {!usuario && (
+                    <button className="random-button favorites-login" type="button" onClick={abrirLogin}>
+                        Entre ou crie uma conta para sincronizar seus favoritos
+                    </button>
+                )}
             </div>
             {historiasFavoritas.length > 0 ? (
                 <div className="story-grid">

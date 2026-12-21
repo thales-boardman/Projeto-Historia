@@ -1,9 +1,18 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import AuthDialog from "./components/AuthDialog";
 import historiasLocais from "./data/historias.json";
 import citacoesLocais from "./data/citacoes.json";
-import { carregarConteudo, isApiConfigured } from "./services/api";
+import {
+    carregarConteudo,
+    carregarSessao,
+    entrarNaConta,
+    isApiConfigured,
+    registrarConta,
+    sairDaConta as encerrarSessao,
+    salvarFavoritos as salvarFavoritosApi,
+} from "./services/api";
 import { getDailyStoryIndex } from "./utils/dailyStory";
 import Home from "./pages/Home";
 import Historia from "./pages/Historia";
@@ -11,11 +20,26 @@ import Favoritos from "./pages/Favoritos";
 import "./App.css";
 
 const STORAGE_KEY = "historia-hoje-favoritos";
+const AUTH_TOKEN_KEY = "historia-hoje-token";
 const TEXT_SIZE_KEY = "historia-hoje-tamanho-texto";
 const TEXT_SIZES = ["small", "medium", "large", "extra-large"];
 
 function App() {
     const [pagina, setPagina] = useState("inicio");
+    const [auth, setAuth] = useState(() => {
+        try {
+            const token = window.localStorage.getItem(AUTH_TOKEN_KEY);
+            return token
+                ? { status: "loading", token, user: null }
+                : { status: "guest", token: "", user: null };
+        } catch (error) {
+            console.error("Não foi possível carregar a sessão salva.", error);
+            return { status: "guest", token: "", user: null };
+        }
+    });
+    const [loginAberto, setLoginAberto] = useState(false);
+    const [erroFavoritos, setErroFavoritos] = useState("");
+    const guestFavorites = useRef([]);
     const [conteudo, setConteudo] = useState(() => (
         isApiConfigured
             ? null
@@ -46,12 +70,50 @@ function App() {
     });
 
     useEffect(() => {
+        if (auth.status !== "loading") return undefined;
+        let ativo = true;
+        carregarSessao(auth.token)
+            .then(async (sessao) => {
+                if (!ativo) return;
+                const mesclados = [...new Set([...sessao.favorites, ...guestFavorites.current])];
+                if (mesclados.length !== sessao.favorites.length) {
+                    await salvarFavoritosApi(mesclados, auth.token);
+                }
+                if (!ativo) return;
+                setFavoritos(mesclados);
+                setAuth({ status: "authenticated", token: auth.token, user: sessao.user });
+            })
+            .catch((error) => {
+                if (!ativo) return;
+                if (error.status === 401) {
+                    try {
+                        window.localStorage.removeItem(AUTH_TOKEN_KEY);
+                    } catch (storageError) {
+                        console.error("Não foi possível limpar a sessão expirada.", storageError);
+                    }
+                } else {
+                    setErroFavoritos(`Não foi possível sincronizar sua conta: ${error.message}`);
+                }
+                setAuth({ status: "guest", token: "", user: null });
+            });
+
+        return () => {
+            ativo = false;
+        };
+    }, [auth.status, auth.token]);
+
+    useEffect(() => {
+        if (auth.status === "authenticated" || auth.status === "loading") return;
         try {
             window.localStorage.setItem(STORAGE_KEY, JSON.stringify(favoritos));
         } catch (error) {
             console.error("Não foi possível salvar os favoritos.", error);
         }
-    }, [favoritos]);
+    }, [favoritos, auth.status]);
+
+    useEffect(() => {
+        if (auth.status !== "authenticated") guestFavorites.current = favoritos;
+    }, [favoritos, auth.status]);
 
     useEffect(() => {
         document.documentElement.dataset.textSize = tamanhoTexto;
@@ -113,12 +175,61 @@ function App() {
         );
     }, [historias]);
 
-    function alternarFavorito(id) {
-        setFavoritos((atuais) =>
-            atuais.includes(id)
-                ? atuais.filter((favoritoId) => favoritoId !== id)
-                : [...atuais, id],
-        );
+    async function alternarFavorito(id) {
+        const proximos = favoritos.includes(id)
+            ? favoritos.filter((favoritoId) => favoritoId !== id)
+            : [...favoritos, id];
+        setFavoritos(proximos);
+        setErroFavoritos("");
+        if (auth.status === "authenticated") {
+            try {
+                await salvarFavoritosApi(proximos, auth.token);
+            } catch (error) {
+                setFavoritos(favoritos);
+                setErroFavoritos(`Não foi possível salvar o favorito: ${error.message}`);
+            }
+        }
+    }
+
+    async function autenticar({ email, password, mode }) {
+        const resposta = mode === "register"
+            ? await registrarConta(email, password)
+            : await entrarNaConta(email, password);
+        const mesclados = [...new Set([...resposta.favorites, ...favoritos])];
+        try {
+            window.localStorage.setItem(AUTH_TOKEN_KEY, resposta.token);
+        } catch (error) {
+            console.error("Não foi possível salvar a sessão.", error);
+            throw new Error("Não foi possível salvar sua sessão neste dispositivo.");
+        }
+
+        setFavoritos(mesclados);
+        setAuth({ status: "authenticated", token: resposta.token, user: resposta.user });
+        setLoginAberto(false);
+        if (mesclados.length !== resposta.favorites.length) {
+            try {
+                await salvarFavoritosApi(mesclados, resposta.token);
+            } catch (error) {
+                setErroFavoritos(`Conta conectada, mas não foi possível sincronizar os favoritos locais: ${error.message}`);
+            }
+        }
+    }
+
+    async function sair() {
+        const token = auth.token;
+        setAuth({ status: "guest", token: "", user: null });
+        setFavoritos(guestFavorites.current);
+        setErroFavoritos("");
+        try {
+            window.localStorage.removeItem(AUTH_TOKEN_KEY);
+        } catch (error) {
+            console.error("Não foi possível limpar a sessão salva.", error);
+        }
+        try {
+            await encerrarSessao(token);
+        } catch (error) {
+            setErroFavoritos(`A sessão foi encerrada neste dispositivo, mas não foi possível avisar o servidor: ${error.message}`);
+        }
     }
 
     function navegarPagina(proximaPagina) {
@@ -146,7 +257,11 @@ function App() {
                 quantidadeFavoritos={favoritos.length}
                 tamanhoTexto={tamanhoTexto}
                 definirTamanhoTexto={setTamanhoTexto}
+                usuario={auth.status === "authenticated" ? auth.user : null}
+                abrirLogin={() => setLoginAberto(true)}
+                sairDaConta={sair}
             />
+            {erroFavoritos && <p className="auth-global-error" role="alert">{erroFavoritos}</p>}
             {isApiConfigured && !conteudo && !erroApi && (
                 <main className="page-main api-status" aria-live="polite">
                     <p>Carregando histórias...</p>
@@ -181,8 +296,15 @@ function App() {
                 />
             )}
             {!erroApi && (!isApiConfigured || conteudo) && pagina === "historias" && <Historia {...propriedadesLista} />}
-            {!erroApi && (!isApiConfigured || conteudo) && pagina === "favoritos" && <Favoritos {...propriedadesLista} />}
+            {!erroApi && (!isApiConfigured || conteudo) && pagina === "favoritos" && (
+                <Favoritos
+                    {...propriedadesLista}
+                    usuario={auth.status === "authenticated" ? auth.user : null}
+                    abrirLogin={() => setLoginAberto(true)}
+                />
+            )}
             <Footer navegar={navegarPagina} />
+            {loginAberto && <AuthDialog onClose={() => setLoginAberto(false)} onSubmit={autenticar} />}
         </div>
     );
 }

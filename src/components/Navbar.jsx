@@ -11,7 +11,7 @@ const tamanhosTexto = [
     { id: "extra-large", label: "Extra grande" },
 ];
 
-function Navbar({ pagina, navegar, quantidadeFavoritos, tamanhoTexto, definirTamanhoTexto }) {
+function Navbar({ pagina, navegar, quantidadeFavoritos, tamanhoTexto, definirTamanhoTexto, usuario, abrirLogin, sairDaConta }) {
     return (
         <header className="site-header">
             <a className="brand" href="#inicio" onClick={() => navegar("inicio")} aria-label="História Hoje — página inicial">
@@ -38,6 +38,15 @@ function Navbar({ pagina, navegar, quantidadeFavoritos, tamanhoTexto, definirTam
                 ))}
             </nav>
             <div className="header-tools">
+                {usuario ? (
+                    <button className="account-button" type="button" onClick={sairDaConta} title={usuario.email}>
+                        Sair
+                    </button>
+                ) : (
+                    <button className="account-button" type="button" onClick={abrirLogin}>
+                        Entrar
+                    </button>
+                )}
                 <div className="text-size-control" role="group" aria-label="Tamanho do texto">
                     <span className="text-size-label">TEXTO</span>
                     {tamanhosTexto.map((tamanho, index) => (
