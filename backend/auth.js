@@ -5,13 +5,14 @@ import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { Router } from "express";
 import { Pool } from "pg";
+import { normalizeDatabaseUrl } from "./database/connection.js";
 
 const scrypt = promisify(scryptCallback);
 const databasePath = resolve(dirname(fileURLToPath(import.meta.url)), "database", "accounts.json");
 const sessionDurationMs = 30 * 24 * 60 * 60 * 1000;
 const initialState = { users: [], sessions: [] };
 const pool = process.env.DATABASE_URL
-    ? new Pool({ connectionString: process.env.DATABASE_URL, max: 5 })
+    ? new Pool({ connectionString: normalizeDatabaseUrl(process.env.DATABASE_URL), max: 5 })
     : null;
 let statePromise;
 let writeQueue = Promise.resolve();
@@ -24,26 +25,15 @@ export async function initializeAuthStore() {
         return;
     }
 
-    await pool.query(`
-        CREATE TABLE IF NOT EXISTS users (
-            id UUID PRIMARY KEY,
-            email VARCHAR(254) NOT NULL UNIQUE,
-            salt CHAR(32) NOT NULL,
-            password_hash CHAR(128) NOT NULL,
-            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-        );
-        CREATE TABLE IF NOT EXISTS sessions (
-            token_hash CHAR(64) PRIMARY KEY,
-            user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-            expires_at TIMESTAMPTZ NOT NULL
-        );
-        CREATE INDEX IF NOT EXISTS sessions_user_id_idx ON sessions(user_id);
-        CREATE TABLE IF NOT EXISTS user_favorites (
-            user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-            story_id INTEGER NOT NULL,
-            PRIMARY KEY (user_id, story_id)
-        );
+    const result = await pool.query(`
+        SELECT to_regclass('public.users') AS users,
+            to_regclass('public.sessions') AS sessions,
+            to_regclass('public.user_favorites') AS user_favorites
     `);
+    const tables = result.rows[0];
+    if (!tables.users || !tables.sessions || !tables.user_favorites) {
+        throw new Error("Tabelas de autenticação ausentes. Execute npm run migrate no backend.");
+    }
 }
 
 function hashToken(token) {

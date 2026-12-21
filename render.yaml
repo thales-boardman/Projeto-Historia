@@ -5,12 +5,15 @@ services:
     plan: free
     region: ohio
     buildCommand: npm --prefix backend ci
+    preDeployCommand: npm --prefix backend run migrate
     startCommand: npm --prefix backend start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
       - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_UNPOOLED
         sync: false
       - key: CORS_ORIGIN
         value: https://thales-boardman.github.io
