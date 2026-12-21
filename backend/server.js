@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import express from "express";
-import { createAuthRouter } from "./auth.js";
+import { createAuthRouter, initializeAuthStore } from "./auth.js";
 
 const serverDirectory = dirname(fileURLToPath(import.meta.url));
 const projectDirectory = resolve(serverDirectory, "..");
@@ -96,6 +96,7 @@ app.use((error, _request, response, _next) => {
 });
 
 const port = Number(process.env.PORT) || 3001;
+await initializeAuthStore();
 app.listen(port, () => {
     console.log(`História Hoje API disponível em http://localhost:${port}`);
 });

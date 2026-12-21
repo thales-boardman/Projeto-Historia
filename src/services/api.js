@@ -27,6 +27,10 @@ async function requestJson(url, options) {
 }
 
 function authRequest(path, options = {}, token) {
+    if (import.meta.env.PROD && !API_BASE_URL) {
+        return Promise.reject(new Error("O login desta publicação ainda não está conectado à API. Configure VITE_API_URL."));
+    }
+
     return requestJson(`${API_ROOT}/auth${path}`, {
         ...options,
         headers: {
