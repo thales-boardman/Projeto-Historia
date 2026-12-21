@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: historia-hoje-api
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm --prefix backend ci
+    startCommand: npm --prefix backend start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGIN
+        value: https://thales-boardman.github.io

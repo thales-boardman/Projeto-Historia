@@ -4,13 +4,47 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { Router } from "express";
+import { Pool } from "pg";
 
 const scrypt = promisify(scryptCallback);
 const databasePath = resolve(dirname(fileURLToPath(import.meta.url)), "database", "accounts.json");
 const sessionDurationMs = 30 * 24 * 60 * 60 * 1000;
 const initialState = { users: [], sessions: [] };
+const pool = process.env.DATABASE_URL
+    ? new Pool({ connectionString: process.env.DATABASE_URL, max: 5 })
+    : null;
 let statePromise;
 let writeQueue = Promise.resolve();
+
+export async function initializeAuthStore() {
+    if (!pool) {
+        if (process.env.NODE_ENV === "production") {
+            throw new Error("DATABASE_URL é obrigatório em produção.");
+        }
+        return;
+    }
+
+    await pool.query(`
+        CREATE TABLE IF NOT EXISTS users (
+            id UUID PRIMARY KEY,
+            email VARCHAR(254) NOT NULL UNIQUE,
+            salt CHAR(32) NOT NULL,
+            password_hash CHAR(128) NOT NULL,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+        );
+        CREATE TABLE IF NOT EXISTS sessions (
+            token_hash CHAR(64) PRIMARY KEY,
+            user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+            expires_at TIMESTAMPTZ NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS sessions_user_id_idx ON sessions(user_id);
+        CREATE TABLE IF NOT EXISTS user_favorites (
+            user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+            story_id INTEGER NOT NULL,
+            PRIMARY KEY (user_id, story_id)
+        );
+    `);
+}
 
 function hashToken(token) {
     return createHash("sha256").update(token).digest("hex");
@@ -77,31 +111,192 @@ function requireText(value, label) {
     return value;
 }
 
-async function createSession(userId) {
+function newSession(userId) {
     const token = randomBytes(32).toString("base64url");
-    const session = {
+    return {
+        token,
         tokenHash: hashToken(token),
         userId,
-        expiresAt: Date.now() + sessionDurationMs,
+        expiresAt: new Date(Date.now() + sessionDurationMs),
     };
+}
 
-    await updateState((state) => {
-        state.sessions = state.sessions.filter((item) => item.expiresAt > Date.now());
-        state.sessions.push(session);
-    });
+async function createSession(userId) {
+    const session = newSession(userId);
+    if (pool) {
+        await pool.query("DELETE FROM sessions WHERE expires_at <= NOW()");
+        await pool.query(
+            "INSERT INTO sessions (token_hash, user_id, expires_at) VALUES ($1, $2, $3)",
+            [session.tokenHash, userId, session.expiresAt],
+        );
+    } else {
+        await updateState((state) => {
+            state.sessions = state.sessions.filter((item) => item.expiresAt > Date.now());
+            state.sessions.push({
+                tokenHash: session.tokenHash,
+                userId,
+                expiresAt: session.expiresAt.getTime(),
+            });
+        });
+    }
+    return session.token;
+}
 
-    return token;
+async function registerAccount(email, password) {
+    const salt = randomBytes(16).toString("hex");
+    const passwordHash = (await scrypt(password, salt, 64)).toString("hex");
+    const user = { id: randomUUID(), email, favorites: [] };
+
+    if (!pool) {
+        const savedUser = await updateState((state) => {
+            if (state.users.some((item) => item.email === email)) {
+                const error = new Error("Já existe uma conta com este e-mail.");
+                error.status = 409;
+                throw error;
+            }
+            state.users.push({ ...user, salt, passwordHash });
+            return user;
+        });
+        return {
+            token: await createSession(savedUser.id),
+            user: publicUser(savedUser),
+            favorites: savedUser.favorites,
+        };
+    }
+
+    const session = newSession(user.id);
+    const client = await pool.connect();
+    try {
+        await client.query("BEGIN");
+        await client.query(
+            "INSERT INTO users (id, email, salt, password_hash) VALUES ($1, $2, $3, $4)",
+            [user.id, email, salt, passwordHash],
+        );
+        await client.query("DELETE FROM sessions WHERE expires_at <= NOW()");
+        await client.query(
+            "INSERT INTO sessions (token_hash, user_id, expires_at) VALUES ($1, $2, $3)",
+            [session.tokenHash, user.id, session.expiresAt],
+        );
+        await client.query("COMMIT");
+    } catch (error) {
+        await client.query("ROLLBACK");
+        if (error.code === "23505") {
+            error.status = 409;
+            error.message = "Já existe uma conta com este e-mail.";
+        }
+        throw error;
+    } finally {
+        client.release();
+    }
+
+    return { token: session.token, user: publicUser(user), favorites: [] };
+}
+
+async function loginAccount(email, password) {
+    const user = pool
+        ? (await pool.query(
+            "SELECT id, email, salt, password_hash FROM users WHERE email = $1",
+            [email],
+        )).rows[0]
+        : await readState((state) => state.users.find((item) => item.email === email));
+    if (!user) return null;
+
+    const attemptedHash = await scrypt(password, user.salt, 64);
+    const savedHash = Buffer.from(pool ? user.password_hash : user.passwordHash, "hex");
+    if (savedHash.length !== attemptedHash.length || !timingSafeEqual(savedHash, attemptedHash)) {
+        return null;
+    }
+
+    let favorites;
+    if (pool) {
+        favorites = (await pool.query(
+            "SELECT story_id FROM user_favorites WHERE user_id = $1 ORDER BY story_id",
+            [user.id],
+        )).rows.map((row) => row.story_id);
+    } else {
+        favorites = user.favorites;
+    }
+
+    return {
+        token: await createSession(user.id),
+        user: publicUser(user),
+        favorites,
+    };
 }
 
 async function getAuthenticatedUser(request) {
     const authorization = request.get("Authorization") || "";
     const match = authorization.match(/^Bearer ([A-Za-z0-9_-]+)$/);
     if (!match) return null;
+    const tokenHash = hashToken(match[1]);
+
+    if (pool) {
+        const result = await pool.query(
+            `SELECT u.id, u.email,
+                COALESCE(
+                    array_agg(f.story_id) FILTER (WHERE f.story_id IS NOT NULL),
+                    ARRAY[]::INTEGER[]
+                ) AS favorites
+             FROM sessions s
+             JOIN users u ON u.id = s.user_id
+             LEFT JOIN user_favorites f ON f.user_id = u.id
+             WHERE s.token_hash = $1 AND s.expires_at > NOW()
+             GROUP BY u.id, u.email`,
+            [tokenHash],
+        );
+        return result.rows[0] || null;
+    }
 
     return readState((state) => {
-        const session = state.sessions.find((item) => item.tokenHash === hashToken(match[1]));
+        const session = state.sessions.find((item) => item.tokenHash === tokenHash);
         if (!session || session.expiresAt <= Date.now()) return null;
         return state.users.find((user) => user.id === session.userId) || null;
+    });
+}
+
+async function saveFavorites(userId, favorites) {
+    if (!pool) {
+        return updateState((state) => {
+            const user = state.users.find((item) => item.id === userId);
+            if (!user) {
+                const error = new Error("Conta não encontrada.");
+                error.status = 401;
+                throw error;
+            }
+            user.favorites = favorites;
+            return user.favorites;
+        });
+    }
+
+    const client = await pool.connect();
+    try {
+        await client.query("BEGIN");
+        await client.query("DELETE FROM user_favorites WHERE user_id = $1", [userId]);
+        if (favorites.length > 0) {
+            await client.query(
+                `INSERT INTO user_favorites (user_id, story_id)
+                 SELECT $1, ids.story_id FROM UNNEST($2::INTEGER[]) AS ids(story_id)`,
+                [userId, favorites],
+            );
+        }
+        await client.query("COMMIT");
+        return favorites;
+    } catch (error) {
+        await client.query("ROLLBACK");
+        throw error;
+    } finally {
+        client.release();
+    }
+}
+
+async function revokeSession(tokenHash) {
+    if (pool) {
+        await pool.query("DELETE FROM sessions WHERE token_hash = $1", [tokenHash]);
+        return;
+    }
+
+    await updateState((state) => {
+        state.sessions = state.sessions.filter((session) => session.tokenHash !== tokenHash);
     });
 }
 
@@ -119,27 +314,8 @@ export function createAuthRouter({ getHistorias }) {
                 return response.status(400).json({ error: "A senha deve ter entre 8 e 128 caracteres." });
             }
 
-            const user = await updateState(async (state) => {
-                if (state.users.some((item) => item.email === email)) {
-                    const error = new Error("Já existe uma conta com este e-mail.");
-                    error.status = 409;
-                    throw error;
-                }
-
-                const salt = randomBytes(16).toString("hex");
-                const passwordHash = await scrypt(password, salt, 64);
-                const newUser = {
-                    id: randomUUID(),
-                    email,
-                    salt,
-                    passwordHash: passwordHash.toString("hex"),
-                    favorites: [],
-                };
-                state.users.push(newUser);
-                return newUser;
-            });
-            const token = await createSession(user.id);
-            return response.status(201).json({ token, user: publicUser(user), favorites: user.favorites });
+            const account = await registerAccount(email, password);
+            return response.status(201).json(account);
         } catch (error) {
             return sendError(response, error);
         }
@@ -149,23 +325,11 @@ export function createAuthRouter({ getHistorias }) {
         try {
             const email = requireText(request.body?.email, "E-mail").trim().toLowerCase();
             const password = requireText(request.body?.password, "Senha");
-            const user = await readState(async (state) => {
-                const found = state.users.find((item) => item.email === email);
-                if (!found) return null;
-                const attemptedHash = await scrypt(password, found.salt, 64);
-                const savedHash = Buffer.from(found.passwordHash, "hex");
-                return savedHash.length === attemptedHash.length
-                    && timingSafeEqual(savedHash, attemptedHash)
-                    ? found
-                    : null;
-            });
-
-            if (!user) {
+            const account = await loginAccount(email, password);
+            if (!account) {
                 return response.status(401).json({ error: "E-mail ou senha incorretos." });
             }
-
-            const token = await createSession(user.id);
-            return response.json({ token, user: publicUser(user), favorites: user.favorites });
+            return response.json(account);
         } catch (error) {
             return sendError(response, error);
         }
@@ -196,16 +360,7 @@ export function createAuthRouter({ getHistorias }) {
                 return response.status(400).json({ error: "A lista contém uma história inválida." });
             }
 
-            const savedFavorites = await updateState((state) => {
-                const account = state.users.find((item) => item.id === user.id);
-                if (!account) {
-                    const error = new Error("Conta não encontrada.");
-                    error.status = 401;
-                    throw error;
-                }
-                account.favorites = favorites;
-                return account.favorites;
-            });
+            const savedFavorites = await saveFavorites(user.id, favorites);
             return response.json({ favorites: savedFavorites });
         } catch (error) {
             return sendError(response, error);
@@ -216,12 +371,7 @@ export function createAuthRouter({ getHistorias }) {
         try {
             const authorization = request.get("Authorization") || "";
             const match = authorization.match(/^Bearer ([A-Za-z0-9_-]+)$/);
-            if (match) {
-                const tokenHash = hashToken(match[1]);
-                await updateState((state) => {
-                    state.sessions = state.sessions.filter((session) => session.tokenHash !== tokenHash);
-                });
-            }
+            if (match) await revokeSession(hashToken(match[1]));
             return response.sendStatus(204);
         } catch (error) {
             return sendError(response, error);
