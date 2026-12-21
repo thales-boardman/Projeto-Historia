@@ -38,8 +38,11 @@ A aplicação funciona sem servidor usando os arquivos JSON locais. O GitHub Pag
 ```bash
 cd backend
 npm install
+npm run migrate
 npm start
 ```
+
+O `npm run migrate` lê a connection string direta `DATABASE_URL_UNPOOLED` do `.env.local` da raiz e prepara o schema; o backend usa a conexão poolada `DATABASE_URL`. Os scripts do backend carregam esse `.env.local` automaticamente.
 
 Para conectar o frontend local à API, crie `.env.local` na raiz com:
 
@@ -61,7 +64,7 @@ Rotas disponíveis:
 - `PUT /api/auth/favorites` — atualiza favoritos da conta.
 - `DELETE /api/auth/session` — encerra a sessão.
 
-Em desenvolvimento, sem `DATABASE_URL`, contas e senhas com hash ficam em `backend/database/accounts.json`, ignorado pelo Git. Em produção, o backend exige `DATABASE_URL` e guarda contas, sessões e favoritos em PostgreSQL. Senhas são derivadas com scrypt; o frontend guarda o token de sessão no armazenamento local. O login de demonstração ainda precisa de controles adicionais antes de uso comercial.
+Sem `DATABASE_URL`, o modo local guarda contas e senhas com hash em `backend/database/accounts.json`, ignorado pelo Git. Com Neon, contas, sessões e favoritos ficam no PostgreSQL. Senhas são derivadas com scrypt; o frontend guarda o token de sessão no armazenamento local. O login de demonstração ainda precisa de controles adicionais antes de uso comercial.
 
 O servidor aceita `PORT` (padrão `3001`) e `CORS_ORIGIN` para restringir origens, separadas por vírgula. Sem essa configuração, o CORS permite requisições de qualquer origem; para publicar a API, configure as origens confiáveis.
 
@@ -81,10 +84,10 @@ O workflow do GitHub Actions publica o conteúdo de `dist` no GitHub Pages quand
 
 O GitHub Pages publica apenas o frontend estático; ele não executa o backend. Para habilitar login no site publicado:
 
-1. Crie um projeto PostgreSQL gratuito no [Neon](https://console.neon.tech/app/projects), de preferência na região `aws-us-east-2` (Ohio), e copie a connection string. Use `sslmode=verify-full` na URL.
-2. No [Render](https://dashboard.render.com), crie um **Blueprint** a partir deste repositório. O arquivo `render.yaml` configura a API; quando solicitado, informe a connection string Neon como `DATABASE_URL`.
+1. Crie um projeto PostgreSQL gratuito no [Neon](https://console.neon.tech/app/projects), de preferência na região `aws-us-east-2` (Ohio), e copie as connection strings poolada (`DATABASE_URL`) e direta (`DATABASE_URL_UNPOOLED`). Use `sslmode=verify-full` nas URLs.
+2. No [Render](https://dashboard.render.com), crie um **Blueprint** a partir deste repositório. O arquivo `render.yaml` configura a API; quando solicitado, informe as duas URLs Neon nos campos correspondentes. A migração do schema roda no pre-deploy.
 3. Após o deploy, copie o endereço da API no Render e acrescente `/api`, por exemplo `https://historia-hoje-api.onrender.com/api`.
 4. No GitHub, abra **Settings → Secrets and variables → Actions → Variables** e crie a variável `VITE_API_URL` com esse endereço.
 5. Execute novamente o workflow **Publicar no GitHub Pages** para gerar o site apontando para a API.
 
-O schema PostgreSQL é criado automaticamente quando a API inicia. Não coloque a connection string no repositório. A API do plano gratuito do Render pode dormir quando fica ociosa, então o primeiro acesso pode demorar; limites dos planos gratuitos podem mudar.
+Não coloque as connection strings no repositório nem as envie no chat. A API do plano gratuito do Render pode dormir quando fica ociosa, então o primeiro acesso pode demorar; limites dos planos gratuitos podem mudar.

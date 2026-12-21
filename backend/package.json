@@ -4,7 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "start": "node --env-file-if-exists=../.env.local server.js",
+    "migrate": "node --env-file-if-exists=../.env.local migrate.js"
+  },
+  "engines": {
+    "node": ">=22.21.0"
   },
   "dependencies": {
     "express": "^5.1.0",
