@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import express from "express";
+import { createAuthRouter } from "./auth.js";
 
 const serverDirectory = dirname(fileURLToPath(import.meta.url));
 const projectDirectory = resolve(serverDirectory, "..");
@@ -16,6 +17,7 @@ if (!dataDirectory) {
 }
 
 const app = express();
+app.use(express.json({ limit: "10kb" }));
 const allowedOrigins = process.env.CORS_ORIGIN
     ?.split(",")
     .map((origin) => origin.trim())
@@ -30,16 +32,12 @@ app.use((request, response, next) => {
         response.setHeader("Vary", "Origin");
     }
 
-    response.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
-    response.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    response.setHeader("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS");
+    response.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
 
     if (request.method === "OPTIONS") {
         return response.sendStatus(204);
     }
-    if (request.method !== "GET") {
-        return response.status(405).json({ error: "A API aceita somente requisições GET." });
-    }
-
     return next();
 });
 
@@ -65,6 +63,9 @@ app.get("/api/health", (_request, response) => {
 
 app.get("/api/historias", enviarArquivoJson("historias.json"));
 app.get("/api/citacoes", enviarArquivoJson("citacoes.json"));
+app.use("/api/auth", createAuthRouter({
+    getHistorias: () => lerJson("historias.json"),
+}));
 
 app.get("/api/historias/:id", async (request, response) => {
     const id = Number(request.params.id);
@@ -87,6 +88,11 @@ app.get("/api/historias/:id", async (request, response) => {
 
 app.use((_request, response) => {
     response.status(404).json({ error: "Rota não encontrada." });
+});
+
+app.use((error, _request, response, _next) => {
+    console.error("Erro inesperado na API.", error);
+    response.status(500).json({ error: "Ocorreu um erro interno. Tente novamente." });
 });
 
 const port = Number(process.env.PORT) || 3001;
